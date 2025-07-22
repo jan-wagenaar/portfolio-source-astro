@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
     --font-family: Montserrat, Calibri, sans-serif;
 
@@ -32,22 +34,22 @@
     --transition-base: 0.3s ease;
     --transition-fast: 0.15s ease-in-out;
 
-    --color-primary-1: #f3c130;
-    --color-primary-2: #91731d;
-    --color-secondary-1: #000;
-    --color-neutral-0: #FFF;
-    --color-neutral-1: #f5f5f5;
-    --color-neutral-2: #F0F0F0;
-    --color-neutral-3: #d9d9d9;
-    --color-neutral-4: #c4c4c4;
-    --color-neutral-5: #9d9d9d;
-    --color-neutral-6: #7b7b7b;
-    --color-neutral-7: #3d3d3d;
-    --color-neutral-8: #2B2B2B;
-    --color-neutral-9: #000;
+    --color-primary-1: #f3c130; /* Tailwind: yellow-400 */
+    --color-primary-2: #91731d; /* Tailwind: yellow-700 */
+    --color-secondary-1: #000; /* Tailwind: black */
+    --color-neutral-0: #FFF; /* Tailwind: white */
+    --color-neutral-1: #f5f5f5; /* Tailwind: gray-100 */
+    --color-neutral-2: #F0F0F0; /* Tailwind: gray-200 */
+    --color-neutral-3: #d9d9d9; /* Tailwind: gray-300 */
+    --color-neutral-4: #c4c4c4; /* Tailwind: gray-400 */
+    --color-neutral-5: #9d9d9d; /* Tailwind: gray-500 */
+    --color-neutral-6: #7b7b7b; /* Tailwind: gray-600 */
+    --color-neutral-7: #3d3d3d; /* Tailwind: gray-800 */
+    --color-neutral-8: #2B2B2B; /* Tailwind: gray-900 */
+    --color-neutral-9: #000; /* Tailwind: black */
 
-    --color-background: #F0F0F0;
-    --color-text: #000;
+    --color-background: #F0F0F0; /* Tailwind: gray-200 */
+    --color-text: #000; /* Tailwind: black */
 
     --img-base-size: 6rem;
     --img-scale-ratio: 2;
@@ -60,37 +62,37 @@
 }
 
 .dark-mode {
-    --color-primary-1: #574512;
-    --color-primary-2: #f8db83;
-    --color-secondary-1: #ffffffde;
-    --color-neutral-0: #121212;
-    --color-neutral-1: #1e1e1e;
-    --color-neutral-2: #222222;
-    --color-neutral-3: #262626;
-    --color-neutral-4: #2B2B2B;
-    --color-neutral-5: #303030;
-    --color-neutral-6: #363636;
-    --color-neutral-7: #3D3D3D;
-    --color-neutral-8: #4F4F4F;
-    --color-neutral-9: #8C8C8C;
+    --color-primary-1: #574512; /* Tailwind: yellow-900 */
+    --color-primary-2: #f8db83; /* Tailwind: yellow-200 */
+    --color-secondary-1: #ffffffde; /* Tailwind: white/opacity-87 */
+    --color-neutral-0: #121212; /* Tailwind: gray-950 */
+    --color-neutral-1: #1e1e1e; /* Tailwind: gray-900 */
+    --color-neutral-2: #222222; /* Tailwind: gray-900 */
+    --color-neutral-3: #262626; /* Tailwind: gray-800 */
+    --color-neutral-4: #2B2B2B; /* Tailwind: gray-800 */
+    --color-neutral-5: #303030; /* Tailwind: gray-800 */
+    --color-neutral-6: #363636; /* Tailwind: gray-700 */
+    --color-neutral-7: #3D3D3D; /* Tailwind: gray-700 */
+    --color-neutral-8: #4F4F4F; /* Tailwind: gray-600 */
+    --color-neutral-9: #8C8C8C; /* Tailwind: gray-500 */
 
-    --color-background: #262626;
-    --color-text: #ffffffde;
+    --color-background: #262626; /* Tailwind: gray-800 */
+    --color-text: #ffffffde; /* Tailwind: white/opacity-87 */
 }
 
-html,
+/* html,
 body {
     margin: 0;
     width: 100%;
-    height: 100%;
+    height: 100%; */
     /* {breakpoints.md`
             & {
               font-size: 112.5%;
             }
         `} TODO: add break points */
-}
+/* } */
 
-body {
+/* body {
     position: relative;
     margin: 0;
     padding: 0;
@@ -100,7 +102,7 @@ body {
     background-color: var(--color-neutral-0);
     color: var(--color-text);
     box-sizing: border-box;
-}
+} */
 
 
 /* #___gatsby {
