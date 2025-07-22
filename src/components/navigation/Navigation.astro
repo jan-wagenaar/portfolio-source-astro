@@ -1,0 +1,129 @@
+<header>
+  <nav>
+    <a href="/" aria-label="Home" class="logo">
+      <h2>j</h2>
+    </a>
+    <div>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+      <button> Toggle theme </button>
+      <button> Toggle menu </button>
+    </div>
+  </nav>
+</header>
+
+<style>
+  header {
+    position: fixed;
+    display: flex;
+    flex: 1;
+    flex-shrink: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3rem;
+    margin: 0;
+    padding: 0 var(--spacing-m);
+    background-color: var(--color-neutral-0);
+    z-index: 100;
+    user-select: none;
+    overflow: hidden;
+    touch-action: none;
+
+    @media (min-width: 992px) {
+      & {
+        position: relative;
+        left: unset;
+        right: unset;
+        bottom: unset;
+        width: auto;
+        height: 4rem;
+        overflow: unset;
+      }
+    }
+  }
+
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  ul {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    /*TODO  display: ${({ $isOpen }) => ($isOpen ? "flex" : "none")}; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    list-style-type: none;
+    z-index: 50;
+    /* background-color: ${({ $isOpen }) =>
+    $isOpen ? "var(--color-neutral-0)" : "none"}; */
+    user-select: auto;
+    touch-action: auto;
+
+    @media (min-width: 992px) {
+      position: relative;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: auto;
+      height: auto;
+      margin: var(--spacing-base) var(--spacing-m);
+    }
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-s) 0;
+    touch-action: auto;
+
+    @media (min-width: 768px) {
+      padding: 0;
+    }
+  }
+
+  .logo {
+    display: block;
+    position: relative;
+    margin-left: 0;
+    margin-bottom: 3.5rem;
+    font-weight: var(--font-weight-bold);
+    text-decoration: inherit;
+    color: var(--color-secondary-1);
+    z-index: 3;
+
+    /* TODO: check css nesting */
+    .font-loading & {
+      font-family: Calibri;
+      font-weight: 700;
+      font-size: 4.9rem;
+      line-height: 1;
+    }
+    @media (min-width: 992px) {
+      & {
+        font-size: 4rem;
+        margin-left: 2.75rem;
+        margin-bottom: -1.25rem;
+      }
+    }
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 3rem;
+  }
+</style>
