@@ -1,0 +1,20 @@
+---
+import MenuItem from "./MenuItem.astro";
+import MenuToggle from "./MenuToggle.astro";
+import ThemeToggle from "./ThemeToggle.astro";
+---
+
+<nav class="flex w-full items-center justify-end md:justify-between">
+  <div class="hidden md:flex flex-1 justify-end">
+    <ul class="flex gap-6 text-lg font-medium">
+      <MenuItem href="/">Home</MenuItem>
+      <MenuItem href="/projects">Projects</MenuItem>
+      <MenuItem href="/posts">Blog </MenuItem>
+      <MenuItem href="/about">About</MenuItem>
+      <MenuItem href="/contact">Contact</MenuItem>
+    </ul>
+
+    <ThemeToggle />
+  </div>
+  <MenuToggle />
+</nav>
