@@ -27,6 +27,8 @@
   },
 
   // General formatting consistency
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 3000,
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
   "files.eol": "\n"
