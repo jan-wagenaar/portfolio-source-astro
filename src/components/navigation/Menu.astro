@@ -2,6 +2,7 @@
 import MenuItem from "./MenuItem.astro";
 import MenuToggle from "./MenuToggle.astro";
 import ThemeToggle from "./ThemeToggle.astro";
+import ThemeToggle2 from "./ThemeToggle2.astro";
 ---
 
 <nav class="flex w-full items-center justify-end md:justify-between">
@@ -14,7 +15,8 @@ import ThemeToggle from "./ThemeToggle.astro";
       <MenuItem href="/contact">Contact</MenuItem>
     </ul>
 
-    <ThemeToggle client:load />
+    <ThemeToggle />
+    <ThemeToggle2 />
   </div>
   <MenuToggle />
 </nav>
