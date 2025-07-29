@@ -1,9 +1,9 @@
 ---
-import type { Page } from "../../types/navigation";
-
 import MenuItem from "./MenuItem.astro";
 import MenuToggle from "./MenuToggle.astro";
 import ThemeToggle from "./ThemeToggle.astro";
+
+import type { Page } from "@app-types/navigation";
 
 interface Props {
   activePage: Page;
@@ -15,17 +15,13 @@ const { activePage } = Astro.props;
 <nav class="flex w-full items-center justify-end md:justify-between">
   <div class="hidden flex-1 justify-end gap-6 md:flex">
     <ul class="flex gap-6 text-lg font-medium">
-      <MenuItem activePage={activePage === "home"} href="/">Home</MenuItem>
-      <MenuItem activePage={activePage === "projects"} href="/projects"
+      <MenuItem isActive={activePage === "home"} href="/">Home</MenuItem>
+      <MenuItem isActive={activePage === "projects"} href="/projects"
         >Projects</MenuItem
       >
-      <MenuItem activePage={activePage === "blog"} href="/posts"
-        >Blog
-      </MenuItem>
-      <MenuItem activePage={activePage === "about"} href="/about"
-        >About</MenuItem
-      >
-      <MenuItem activePage={activePage === "contact"} href="/contact"
+      <MenuItem isActive={activePage === "blog"} href="/blog">Blog </MenuItem>
+      <MenuItem isActive={activePage === "about"} href="/about">About</MenuItem>
+      <MenuItem isActive={activePage === "contact"} href="/contact"
         >Contact</MenuItem
       >
     </ul>

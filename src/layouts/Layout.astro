@@ -4,7 +4,14 @@ import BaseHead from "./BaseHead.astro";
 
 import "../styles/global.css";
 
-const { page, title, description, image } = Astro.props;
+import type { Page } from "@app-types/navigation";
+import type { Props as PageMeta } from "./BaseHead.astro";
+
+interface Props extends PageMeta {
+  activePage: Page;
+}
+
+const { activePage, title, description, image } = Astro.props;
 ---
 
 <!doctype html>
@@ -15,7 +22,7 @@ const { page, title, description, image } = Astro.props;
   <body
     class="p bg-neutral-100 font-sans text-gray-900 dark:bg-neutral-900 dark:text-gray-200"
   >
-    <Header page={page} />
+    <Header activePage={activePage} />
     <main class="flex flex-col md:px-8 lg:px-12">
       <slot />
     </main>
