@@ -1,0 +1,32 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
+<input type="checkbox" id="theme-toggle" class="hidden" />
+<label
+  for="theme-toggle"
+  id="theme-toggle-track"
+  class="nowrap flex h-6 w-14 cursor-pointer flex-row items-center rounded-xl bg-yellow-900 px-2 py-2 transition-all duration-150"
+>
+  <div
+    id="theme-toggle-knob"
+    class="h-5 w-5 overflow-hidden rounded-full bg-white p-1 text-green-900 transition-transform duration-300 ease-in-out"
+  >
+    <Icon name="fa7-solid:sun" class="h-4 w-4" />
+    <Icon name="fa7-solid:moon" />
+  </div>
+</label>
+
+<style>
+  #theme-toggle:checked + #theme-toggle-track #theme-toggle-knob {
+    transform: translateX(100%);
+  }
+
+  #theme-toggle:indeterminate + #theme-toggle-track #theme-toggle-knob {
+    transform: translateX(50%);
+  }
+</style>
+
+<!-- <script>
+    document.getElementById("theme-toggle").indeterminate = true;
+</script> -->
