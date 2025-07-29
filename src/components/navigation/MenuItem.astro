@@ -1,12 +1,47 @@
 ---
-const { href } = Astro.props;
+interface Props {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  children: any;
+  isActive: boolean;
+  href: string;
+}
+
+const { isActive, href } = Astro.props;
 ---
 
 <li>
   <a
     href={href}
-    class="text-gray-700 transition hover:text-purple-700 dark:text-gray-200 dark:hover:text-yellow-300"
+    class="relative z-0 inline-block font-bold uppercase"
+    data-activelink={isActive}
   >
     <slot />
   </a>
 </li>
+
+<style>
+  a::after {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: 0.2rem;
+    left: -0.3rem;
+    width: 0;
+    height: 0.5rem;
+    background-color: var(--color-yellow-800);
+    transition: all 0.1s ease-in-out;
+    transition-delay: 0.1s;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  a:hover::after,
+  &:focus::after,
+  &:active::after {
+    width: calc(100% + 0.6rem);
+  }
+
+  a[data-activelink="true"]::after {
+    width: calc(100% + 0.6rem);
+  }
+</style>
