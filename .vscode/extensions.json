@@ -4,7 +4,6 @@
     "esbenp.prettier-vscode",
     "dbaeumer.vscode-eslint",
     "bradlc.vscode-tailwindcss",
-    "stylelint.vscode-stylelint",
     "EditorConfig.EditorConfig",
     "eamodio.gitlens",
     "usernamehw.errorlens",

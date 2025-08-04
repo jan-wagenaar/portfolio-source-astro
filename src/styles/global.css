@@ -2,6 +2,18 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --color-action-primary: #f3c130;
+  --color-action-primary-dark: #574512;
+  --color-action-secondary: #91731d;
+
+  /* TODO: add brand colour palette */
+}
+
+.dark {
+  --color-action-primary: var(--color-action-primary-dark);
+}
+
 /*
  :root {
     --font-family: Montserrat, Calibri, sans-serif;
