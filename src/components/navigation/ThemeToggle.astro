@@ -28,25 +28,12 @@ import { Icon } from "astro-icon/components";
   </div>
 </label>
 
-<script is:inline>
-  const theme = (() => {
-    const localStorageTheme = localStorage?.getItem("theme") ?? "";
-    if (["dark", "light"].includes(localStorageTheme)) {
-      return localStorageTheme;
-    }
-    if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      return "dark";
-    }
-    return "light";
-  })();
-
-  if (theme === "light") {
-    document.documentElement.classList.remove("dark");
-  } else {
-    document.documentElement.classList.add("dark");
+<script>
+  // Come up with a better way to handle this
+  if (theme) {
+    const checkbox = document.getElementById("theme-toggle");
+    checkbox.checked = theme === "dark";
   }
-
-  window.localStorage.setItem("theme", theme);
 
   const handleToggleClick = ({ target: checkbox }) => {
     const isDark = checkbox.checked;
