@@ -3,15 +3,38 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-action-primary: #f3c130;
-  --color-action-primary-dark: #574512;
-  --color-action-secondary: #91731d;
+  --color-light-action-primary-100: #f8db83;
+  --color-light-action-primary-200: #f6ce58;
+  --color-light-action-primary-500: #f3c130;
+  --color-light-action-primary-700: #d9a720;
+  --color-light-action-primary-800: #91731d;
+  --color-light-action-primary-900: #574512;
 
-  /* TODO: add brand colour palette */
+  --color-dark-action-primary-100: #3c2e0a;
+  --color-dark-action-primary-200: #5a460f;
+  --color-dark-action-primary-500: #b28b1c;
+  --color-dark-action-primary-700: #d3aa34;
+  --color-dark-action-primary-800: #e9bc50;
+  --color-dark-action-primary-900: #f8db83;
+
+  --color-action-primary-100: var(--color-light-action-primary-100);
+  --color-action-primary-200: var(--color-light-action-primary-200);
+  --color-action-primary-500: var(--color-light-action-primary-500);
+  --color-action-primary-700: var(--color-light-action-primary-700);
+  --color-action-primary-800: var(--color-light-action-primary-800);
+  --color-action-primary-900: var(--color-light-action-primary-900);
+
+  --color-action-primary: var(--color-action-primary-500);
+  --color-action-secondary: var(--color-action-primary-700);
 }
 
 .dark {
-  --color-action-primary: var(--color-action-primary-dark);
+  --color-action-primary-100: var(--color-dark-action-primary-100);
+  --color-action-primary-200: var(--color-dark-action-primary-200);
+  --color-action-primary-500: var(--color-dark-action-primary-500);
+  --color-action-primary-700: var(--color-dark-action-primary-700);
+  --color-action-primary-800: var(--color-dark-action-primary-800);
+  --color-action-primary-900: var(--color-dark-action-primary-900);
 }
 
 /*
