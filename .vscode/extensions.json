@@ -10,6 +10,5 @@
     "naumovs.color-highlight",
     "christian-kohler.path-intellisense",
     "wix.vscode-import-cost"
-  ],
-  "unwantedRecommendations": []
+  ]
 }
