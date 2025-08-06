@@ -1,8 +1,24 @@
 ---
-import Welcome from "@components/Welcome.astro";
-import Layout from "@layouts/Layout.astro";
+import Row from "../layouts/Row.astro";
+import RowItem from "../layouts/RowItem.astro";
+import Layout from "../layouts/Layout.astro";
+import IllustrationHero from "../assets/illustrations/index-welcome.svg";
+import IllustrationProfile from "../assets/illustrations/index-profile.svg";
 ---
 
 <Layout activePage="home" title="Home" description="Welcome to my portfolio!">
-  <Welcome />
+  <Row reversed>
+    <RowItem>
+      <h1>I like building</h1>
+    </RowItem>
+    <RowItem bgColor="bg-action-primary">
+      <IllustrationHero class="max-w-sm" />
+    </RowItem>
+  </Row>
+  <Row>
+    <RowItem>
+      <IllustrationProfile height="150" width="150" />
+      <h2>Creative Low Code developer from Haarlem, the Netherlands.</h2>
+    </RowItem>
+  </Row>
 </Layout>

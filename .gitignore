@@ -4,6 +4,9 @@ dist/
 # generated types
 .astro/
 
+# reports
+coverage/
+
 # dependencies
 node_modules/
 
