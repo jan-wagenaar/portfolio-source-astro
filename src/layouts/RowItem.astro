@@ -1,0 +1,18 @@
+---
+const { bgColor, height } = Astro.props;
+
+interface Props {
+  bgColor?: string;
+  height?: string;
+}
+---
+
+<div
+  class:list={[
+    "flex min-h-32 flex-1 flex-col items-center justify-center gap-8 p-8",
+    bgColor,
+    height,
+  ]}
+>
+  <slot />
+</div>
