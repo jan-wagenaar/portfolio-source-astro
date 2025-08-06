@@ -3,9 +3,17 @@ import { Icon } from "astro-icon/components";
 ---
 
 <label class="relative inline-flex cursor-pointer items-center select-none">
-  <input id="theme-toggle" type="checkbox" value="" class="peer sr-only" />
+  <input
+    id="theme-toggle"
+    type="checkbox"
+    value=""
+    role="switch"
+    class="peer sr-only"
+    aria-label="Toggle dark mode"
+  />
   <div
     id="theme-toggle-track"
+    aria-hidden="true"
     class="peer-visible:ring-4 peer-checked:bg-action-primary peer-hover:ring-action-primary-200 peer-focus:ring-action-primary-200 peer-active:ring-action-primary-700 relative h-8 w-16 rounded-full bg-gray-200 transition-all duration-100 peer-hover:ring-4 peer-focus:ring-4 peer-active:ring-4 peer-checked:[&_#theme-toggle-thumb]:translate-x-8 peer-checked:[&_#theme-toggle-thumb]:border-white rtl:peer-checked:[&_#theme-toggle-thumb]:-translate-x-8 not-peer-checked:[&_#theme-toggle-thumb_#theme-toggle-moon]:translate-y-10 peer-checked:[&_#theme-toggle-thumb_#theme-toggle-sun]:-translate-y-10"
   >
     <!-- track -->
@@ -28,15 +36,27 @@ import { Icon } from "astro-icon/components";
   </div>
 </label>
 
-<script>
-  // Come up with a better way to handle this
-  if (theme) {
-    const checkbox = document.getElementById("theme-toggle");
-    checkbox.checked = theme === "dark";
+<script is:inline>
+  const theme = (() => {
+    const localStorageTheme = localStorage?.getItem("theme") ?? "";
+    if (["dark", "light"].includes(localStorageTheme)) {
+      return localStorageTheme;
+    }
+    if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      return "dark";
+    }
+    return "light";
+  })();
+
+  if (theme === "light") {
+    document.documentElement.classList.remove("dark");
+  } else {
+    document.documentElement.classList.add("dark");
   }
 
-  const handleToggleClick = ({ target: checkbox }) => {
-    const isDark = checkbox.checked;
+  window.localStorage.setItem("theme", theme);
+
+  const handleToggleClick = ({ target: { checked: isDark } }) => {
     console.log("Theme toggle clicked:", isDark ? "dark" : "light");
     const root = document.documentElement;
     root.classList.toggle("dark", isDark);
