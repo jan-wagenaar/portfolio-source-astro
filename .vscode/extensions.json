@@ -4,13 +4,11 @@
     "esbenp.prettier-vscode",
     "dbaeumer.vscode-eslint",
     "bradlc.vscode-tailwindcss",
-    "stylelint.vscode-stylelint",
     "EditorConfig.EditorConfig",
     "eamodio.gitlens",
     "usernamehw.errorlens",
     "naumovs.color-highlight",
     "christian-kohler.path-intellisense",
     "wix.vscode-import-cost"
-  ],
-  "unwantedRecommendations": []
+  ]
 }
