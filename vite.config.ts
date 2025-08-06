@@ -2,5 +2,9 @@
 import { getViteConfig } from "astro/config";
 
 export default getViteConfig({
-  test: {},
+  test: {
+    coverage: {
+      reporter: ["text"],
+    },
+  },
 });
