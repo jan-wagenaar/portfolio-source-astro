@@ -1,9 +1,14 @@
 ---
-import Layout from "../layouts/Layout.astro";
-
 import Welcome from "../components/Welcome.astro";
+import DuoRow from "../layouts/DuoRow.astro";
+import Layout from "../layouts/Layout.astro";
+import Row from "../layouts/Row.astro";
 ---
 
-<Layout tile="Home" description="Content">
-  <Welcome />
+<Layout tile="Home" description="Welcome to my portfolio!">
+  <DuoRow>
+    <Fragment slot="left"> This is the left side of the DuoRow. </Fragment>
+    <Fragment slot="right"> This is the right side of the DuoRow. </Fragment>
+  </DuoRow>
+  <Row><Welcome /></Row>
 </Layout>

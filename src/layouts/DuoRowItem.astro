@@ -1,0 +1,16 @@
+---
+const { hightlight } = Astro.props;
+
+interface Props {
+  hightlight?: boolean;
+}
+---
+
+<div
+  class:list={[
+    "flex min-h-24 flex-1 items-center justify-center bg-neutral-100 p-4 dark:bg-neutral-900",
+    hightlight && "bg-action-primary",
+  ]}
+>
+  <slot />
+</div>
