@@ -13,8 +13,8 @@ const { activePage } = Astro.props;
 ---
 
 <nav class="flex w-full items-center justify-end md:justify-between">
-  <div class="hidden flex-1 justify-end gap-6 md:flex">
-    <ul class="flex gap-6 text-lg font-medium">
+  <div class="hidden flex-1 justify-end gap-8 md:flex">
+    <ul class="text-md flex items-center gap-8 font-medium">
       <MenuItem isActive={activePage === "home"} href="/">Home</MenuItem>
       <MenuItem isActive={activePage === "projects"} href="/projects"
         >Projects</MenuItem

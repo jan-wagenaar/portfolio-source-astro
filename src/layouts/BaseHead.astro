@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 import { SITE_TITLE } from "../consts";
 import FallbackImage from "../assets/background.svg";
 
@@ -20,7 +21,7 @@ const { title, description, image = FallbackImage } = Astro.props;
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="sitemap" href="/sitemap-index.xml" />
 
-<!-- Font preloads -->
+<!-- Font preloads
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link
   rel="preconnect"
@@ -32,7 +33,7 @@ const { title, description, image = FallbackImage } = Astro.props;
   href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap"
   media="print"
   onload="this.media='all'"
-/>
+/> -->
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
@@ -55,3 +56,4 @@ const { title, description, image = FallbackImage } = Astro.props;
 <meta property="twitter:title" content={title} />
 <meta property="twitter:description" content={description} />
 <meta property="twitter:image" content={new URL(image.src, Astro.url)} />
+<Font cssVariable="--font-montserrat" preload />
