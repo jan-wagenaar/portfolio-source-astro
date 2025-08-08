@@ -1,13 +1,82 @@
 ---
+import LinkButton from "@components/interaction/LinkButton.astro";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
+import { Picture } from "astro:assets";
+import Container from "@layouts/Container.astro";
+
+// Content
+import PtofilePicture from "@assets/images/profile-picture.jpg";
+import HighlightPlayful from "@assets/illustrations/about-highlight-playful.svg";
+import HighlightCritical from "@assets/illustrations/about-highlight-critical-thinker.svg";
+import HighlightLearning from "@assets/illustrations/about-highlight-learning.svg";
+import AboutSkills from "@assets/illustrations/about-skills.svg";
+import AboutExperience from "@assets/illustrations/about-experience.svg";
+import AboutEducation from "@assets/illustrations/about-education.svg";
 ---
 
 <Layout activePage="about" title="About" description="TODO">
   <Row>
     <RowItem>
-      <h1>About</h1>
+      <div>
+        <h1>Hi, I'm Jan</h1>
+        <p>Creative Low Code developer from Haarlem.</p>
+        <LinkButton href="https://www.linkedin.com/in/jan-wagenaar/"
+          >Connect on LinkedIn</LinkButton
+        >
+      </div>
+    </RowItem>
+    <RowItem>
+      <Picture src={PtofilePicture} alt="Profile picture" />
     </RowItem>
   </Row>
+  <Row>
+    <RowItem>
+      <HighlightPlayful />
+
+      <h2>Playful at heart</h2>
+      <p>Experimenting generates new insights.</p>
+    </RowItem>
+    <RowItem>
+      <HighlightCritical />
+
+      <h2>Critical thinker</h2>
+      <p>Keep reinventing by analyzing yourselves.</p>
+    </RowItem>
+    <RowItem>
+      <HighlightLearning />
+      <h2>Learning by doing</h2>
+      <p>Keep reinventing by analyzing yourselves.</p>
+    </RowItem>
+  </Row>
+  <Container>
+    <Row>
+      <RowItem>
+        <h3>Skills</h3>
+        <p>To be determined</p>
+      </RowItem>
+      <RowItem>
+        <AboutSkills />
+      </RowItem>
+    </Row>
+    <Row reversed>
+      <RowItem>
+        <AboutExperience />
+      </RowItem>
+      <RowItem>
+        <h3>Experience</h3>
+        <p>To be determined</p>
+      </RowItem>
+    </Row>
+    <Row>
+      <RowItem>
+        <h3>Eduction</h3>
+        <p>To be determined</p>
+      </RowItem>
+      <RowItem>
+        <AboutEducation />
+      </RowItem>
+    </Row>
+  </Container>
 </Layout>

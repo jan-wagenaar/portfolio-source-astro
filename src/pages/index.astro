@@ -1,15 +1,21 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import Row from "../layouts/Row.astro";
-import RowItem from "../layouts/RowItem.astro";
-import IllustrationHero from "../assets/illustrations/index-welcome.svg";
-import IllustrationProfile from "../assets/illustrations/index-profile.svg";
+import Layout from "@layouts/Layout.astro";
+import Row from "@layouts/Row.astro";
+import RowItem from "@layouts/RowItem.astro";
+import IllustrationHero from "@assets/illustrations/index-welcome.svg";
+import IllustrationProfile from "@assets/illustrations/index-profile.svg";
+import IllustrationHire from "@assets/illustrations/index-hire.svg";
+import IllustrationDevelop from "@assets/illustrations/index-developfaster.svg";
+import LinkButton from "@components/interaction/LinkButton.astro";
+import Container from "@layouts/Container.astro";
 ---
 
 <Layout activePage="home" title="Home" description="Welcome to my portfolio!">
   <Row reversed>
     <RowItem>
       <h1>I like building</h1>
+      <p>OutSystems applications to be specific.</p>
+      <LinkButton href="/projects">Checkout my projects</LinkButton>
     </RowItem>
     <RowItem bgColor="bg-action-primary">
       <IllustrationHero class="max-w-sm" />
@@ -18,7 +24,42 @@ import IllustrationProfile from "../assets/illustrations/index-profile.svg";
   <Row>
     <RowItem>
       <IllustrationProfile height="150" width="150" />
-      <h2>Creative Low Code developer from Haarlem, the Netherlands.</h2>
+      <h2 class="text-center">
+        Creative Low Code developer from Haarlem, the Netherlands.
+      </h2>
+      <LinkButton href="/about">Get to know me</LinkButton>
     </RowItem>
   </Row>
+  <Container>
+    <Row>
+      <RowItem>
+        <div>
+          <h2>Open for an opportunity</h2>
+          <p>
+            Want to lift your company's app to a new level? I'm offering a fresh
+            mind with a focus on usability, continuity and design.
+          </p>
+          <LinkButton href="/contact">Let's talk</LinkButton>
+        </div>
+      </RowItem>
+      <RowItem>
+        <IllustrationHire />
+      </RowItem>
+    </Row>
+    <Row reversed>
+      <RowItem>
+        <IllustrationDevelop />
+      </RowItem>
+      <RowItem>
+        <div>
+          <h2>Develop faster</h2>
+          <p>
+            Low Code allows to speed up your development cycles. Put less effort
+            in re-inventing the wheel and more in functionality that really
+            matters.
+          </p>
+        </div>
+      </RowItem>
+    </Row>
+  </Container>
 </Layout>
