@@ -64,7 +64,7 @@ import { Icon } from "astro-icon/components";
 
     localStorage.setItem("theme", isDark ? "dark" : "light");
   };
-
+  // TODO fix checked state when page loads
   document
     .getElementById("theme-toggle")
     ?.addEventListener("click", handleToggleClick);

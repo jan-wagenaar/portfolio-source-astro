@@ -1,13 +1,34 @@
 ---
+import LinkButton from "@components/interaction/LinkButton.astro";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
+
+import IllustrationContact from "../assets/illustrations/contact-coffee.svg";
+import ContactPhone from "../assets/illustrations/contact-phone.svg";
+import ContactEmail from "../assets/illustrations/contact-email.svg";
 ---
 
 <Layout activePage="contact" title="Contact" description="TODO">
   <Row>
+    <RowItem bgColor="bg-action-primary">
+      <a href="tel:"><ContactPhone />Call me</a>
+    </RowItem>
     <RowItem>
-      <h1>Contact</h1>
+      <a href="mailto:"><ContactEmail />Send a message</a>
+    </RowItem>
+  </Row>
+  <Row reversed>
+    <RowItem>
+      <h2>Let's get a cup of coffee</h2>
+      <p>
+        If you want to get to know me better before contacting, please click
+        below.
+      </p>
+      <LinkButton href="/about">About me</LinkButton>
+    </RowItem>
+    <RowItem>
+      <IllustrationContact class="max-w-xs" />
     </RowItem>
   </Row>
 </Layout>

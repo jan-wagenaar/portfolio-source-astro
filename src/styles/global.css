@@ -58,6 +58,10 @@ p {
     @apply text-base;
 }
 
+svg {
+    @apply max-w-2xl;
+}
+
 
 /*
  :root {

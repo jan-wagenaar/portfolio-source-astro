@@ -1,18 +1,21 @@
 ---
-const { bgColor, height } = Astro.props;
+const { bgColor, height, inlineCenter = true } = Astro.props;
 
 interface Props {
   bgColor?: string;
   height?: string;
+  inlineCenter?: boolean;
 }
 ---
 
 <div
   class:list={[
-    "flex min-h-32 flex-1 flex-col items-center justify-center gap-8 p-8",
+    "flex min-h-32 flex-1 flex-col justify-center gap-8 px-4 py-12 text-start md:px-8 md:py-18",
     bgColor,
     height,
+    inlineCenter && "items-center",
   ]}
 >
   <slot />
 </div>
+<!-- TODO: treat text blocks as one -->
