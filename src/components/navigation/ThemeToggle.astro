@@ -57,6 +57,11 @@ import { Icon } from "astro-icon/components";
 
   window.localStorage.setItem("theme", theme);
 
+  const toggle = document.getElementById("theme-toggle");
+  if (toggle) {
+    toggle.checked = theme === "dark";
+  }
+
   const handleToggleClick = ({ target: { checked: isDark } }) => {
     console.log("Theme toggle clicked:", isDark ? "dark" : "light");
     const root = document.documentElement;

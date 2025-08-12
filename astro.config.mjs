@@ -11,15 +11,16 @@ export default defineConfig({
   },
   integrations: [icon()],
   experimental: {
-    fonts: [{
-      provider: fontProviders.google(),
-      name: "Montserrat",
-      cssVariable: "--font-montserrat",
+    fonts: [
+      {
+        provider: fontProviders.google(),
+        name: "Montserrat",
+        cssVariable: "--font-montserrat",
 
-      weights: [400, 500, 600, 700],
-      styles: ["normal"],
-      subsets: ["latin"],
-
-    }]
-  }
+        weights: [400, 500, 600, 700],
+        styles: ["normal"],
+        subsets: ["latin"],
+      },
+    ],
+  },
 });

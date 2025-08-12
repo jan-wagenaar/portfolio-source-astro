@@ -1,0 +1,58 @@
+---
+import Layout from "@layouts/Layout.astro";
+
+import Row from "@layouts/Row.astro";
+import IllustrationHero from "@assets/illustrations/index-welcome.svg";
+import IllustrationProfile from "@assets/illustrations/index-profile.svg";
+import RowItem from "@layouts/RowItem.astro";
+---
+
+<Layout
+  title="Design Systems"
+  description="Explore my design systems and how they enhance user experience."
+  activePage="home"
+>
+  <Row>
+    <RowItem>
+      <h1 class="text-center">Design Systems</h1>
+
+      <IllustrationHero class="illustration-xl" />
+      <table class="mt-8 w-full table-auto">
+        <thead>
+          <tr>
+            <th>Illustration</th>
+            <th>Size</th>
+            <th>Class</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><IllustrationProfile class="illustration-xs" /></td>
+            <td>Extra Small</td>
+            <td>illustration-xs</td>
+          </tr>
+          <tr>
+            <td><IllustrationProfile class="illustration-sm" /></td>
+            <td>Small</td>
+            <td>illustration-sm</td>
+          </tr>
+          <tr>
+            <td><IllustrationProfile class="illustration-md" /></td>
+            <td>Medium</td>
+            <td>illustration-md</td>
+          </tr>
+          <tr>
+            <td><IllustrationProfile class="illustration-lg" /></td>
+            <td>Large</td>
+            <td>illustration-lg</td>
+          </tr>
+          <tr>
+            <td><IllustrationProfile class="illustration-xl" /></td>
+            <td>Extra Large</td>
+            <td>illustration-xl</td>
+          </tr>
+        </tbody>
+      </table>
+    </RowItem>
+  </Row>
+</Layout>
