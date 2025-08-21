@@ -1,5 +1,5 @@
 ---
-const { bgColor, height, inlineCenter = true } = Astro.props;
+const { bgColor, height, inlineCenter } = Astro.props;
 
 interface Props {
   bgColor?: string;
@@ -10,14 +10,23 @@ interface Props {
 
 <div
   class:list={[
-    "flex flex-1 justify-center px-4 py-12 md:px-8 md:py-18",
+    "flex flex-1 items-center justify-center px-4 py-12 md:px-8 md:py-18",
     bgColor,
     height,
-    inlineCenter && "items-center",
   ]}
 >
-  <div class="block min-h-8 max-w-[45ch] text-start">
+  <div
+    class:list={[
+      "flex min-h-8 max-w-[45ch] flex-col gap-2 text-start [&_p]:pb-6 [&_svg_+_h1,h2,h3,h4,h5]:pt-4",
+      inlineCenter ? "items-center" : "items-start",
+    ]}
+  >
     <slot />
   </div>
 </div>
-<!-- TODO: treat text blocks as one -->
+
+<style>
+  /* & :global(h1,h2,h3,h4) {
+    margin-bottom: var(--);
+  } */
+</style>
