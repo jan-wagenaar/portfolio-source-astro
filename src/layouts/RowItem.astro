@@ -10,12 +10,14 @@ interface Props {
 
 <div
   class:list={[
-    "flex min-h-32 flex-1 flex-col justify-center gap-8 px-4 py-12 text-start md:px-8 md:py-18",
+    "flex flex-1 justify-center px-4 py-12 md:px-8 md:py-18",
     bgColor,
     height,
     inlineCenter && "items-center",
   ]}
 >
-  <slot />
+  <div class="block min-h-8 max-w-[45ch] text-start">
+    <slot />
+  </div>
 </div>
 <!-- TODO: treat text blocks as one -->

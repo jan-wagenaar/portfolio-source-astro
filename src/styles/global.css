@@ -58,32 +58,34 @@ p {
   @apply text-base;
 }
 
-svg {
-  @apply max-w-100;
-}
 svg.illustration-xxs {
-  @apply max-w-24;
+  @apply w-full h-auto max-w-18;
 }
 
 svg.illustration-xs {
-  @apply max-w-32;
+  @apply w-full h-auto max-h-32 max-w-32;
 }
 
 svg.illustration-sm {
-  @apply max-w-40;
+  @apply w-full h-auto   max-h-40 max-w-40;
 }
 
 svg.illustration-md {
-  @apply max-w-48;
+  @apply w-full h-auto max-w-48;
 }
 
 svg.illustration-lg {
-  @apply max-w-64;
+  @apply w-full h-auto max-w-64;
 }
 
 svg.illustration-xl {
-  @apply max-w-80;
+  @apply w-full h-auto max-w-80;
 }
+
+svg.illustration-xxl {
+  @apply w-full h-auto max-w-96;
+}
+
 
 /*
  :root {
