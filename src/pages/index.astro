@@ -1,5 +1,6 @@
 ---
 import Layout from "@layouts/Layout.astro";
+import Hero from "@layouts/Hero.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import IllustrationHero from "@assets/illustrations/index-welcome.svg";
@@ -11,7 +12,7 @@ import Container from "@layouts/Container.astro";
 ---
 
 <Layout activePage="home" title="Home" description="Welcome to my portfolio!">
-  <Row reversed>
+  <Hero reversed>
     <RowItem>
       <h1>I like building</h1>
       <p>OutSystems applications to be specific.</p>
@@ -20,7 +21,7 @@ import Container from "@layouts/Container.astro";
     <RowItem bgColor="bg-action-primary">
       <IllustrationHero class="illustration-xl" />
     </RowItem>
-  </Row>
+  </Hero>
   <Row>
     <RowItem inlineCenter>
       <IllustrationProfile class="illustration-xs" />

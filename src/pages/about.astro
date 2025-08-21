@@ -1,13 +1,14 @@
 ---
 import LinkButton from "@components/interaction/LinkButton.astro";
 import Layout from "@layouts/Layout.astro";
+import Hero from "@layouts/Hero.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import { Picture } from "astro:assets";
 import Container from "@layouts/Container.astro";
 
 // Content
-import PtofilePicture from "@assets/images/profile-picture.jpg";
+import ProfilePicture from "@assets/images/profile-picture.jpg";
 import HighlightPlayful from "@assets/illustrations/about-highlight-playful.svg";
 import HighlightCritical from "@assets/illustrations/about-highlight-critical-thinker.svg";
 import HighlightLearning from "@assets/illustrations/about-highlight-learning.svg";
@@ -17,7 +18,7 @@ import AboutEducation from "@assets/illustrations/about-education.svg";
 ---
 
 <Layout activePage="about" title="About" description="TODO">
-  <Row>
+  <Hero>
     <RowItem>
       <h1>Hi, I'm Jan</h1>
       <p>Creative Low Code developer from Haarlem.</p>
@@ -25,10 +26,15 @@ import AboutEducation from "@assets/illustrations/about-education.svg";
         >Connect on LinkedIn</LinkButton
       >
     </RowItem>
-    <RowItem>
-      <Picture src={PtofilePicture} alt="Profile picture" />
-    </RowItem>
-  </Row>
+    <div class="flex flex-1 items-center justify-center overflow-hidden">
+      <Picture
+        src={ProfilePicture}
+        alt="Profile picture"
+        layout="full-width"
+        class="objec-cover h-full w-full"
+      />
+    </div>
+  </Hero>
   <Row>
     <RowItem inlineCenter>
       <HighlightPlayful class="illustration-xxs" />
