@@ -1,18 +1,20 @@
 ---
-const { bgColor, height, inlineCenter } = Astro.props;
+const { bgColor, height, inlineCenter, extendedClass } = Astro.props;
 
 interface Props {
   bgColor?: string;
   height?: string;
   inlineCenter?: boolean;
+  extendedClass?: string;
 }
 ---
 
 <div
   class:list={[
-    "box-border flex flex-1 items-center justify-center px-4 py-12 md:px-8 md:py-18",
+    "relative box-border flex flex-1 items-center justify-center px-4 py-12 md:px-8 md:py-18",
     bgColor,
     height,
+    extendedClass,
   ]}
 >
   <div
