@@ -1,9 +1,9 @@
 ---
-const { reversed, extenedClass } = Astro.props;
+const { reversed, extendedClass } = Astro.props;
 
 interface Props {
   reversed?: boolean;
-  extenedClass?: string;
+  extendedClass?: string;
 }
 ---
 
@@ -11,7 +11,7 @@ interface Props {
   class:list={[
     "flex justify-center bg-neutral-100 md:flex-row dark:bg-neutral-800",
     reversed ? "flex-col-reverse" : "flex-col",
-    extenedClass,
+    extendedClass,
   ]}
 >
   <slot />

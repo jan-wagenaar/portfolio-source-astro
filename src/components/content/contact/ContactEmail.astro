@@ -1,0 +1,35 @@
+---
+import IconEmail from "@assets/illustrations/contact-email.svg";
+---
+
+<a href="tel:" class="flex flex-col items-center gap-4 text-2xl font-bold">
+  <IconEmail class="illustration-xxs overflow-visible" />
+  Send a message
+</a>
+
+<style>
+  a :global(.envelope) {
+    fill: var(--color-neutral-0);
+    stroke: var(--color-neutral-0);
+    stroke-width: 0.75rem;
+  }
+
+  a :global(.envelop__lid) {
+    transition: all 150ms ease;
+  }
+
+  a :global(.envelop__inner-lid) {
+    transition: all 150ms ease;
+  }
+
+  a:hover :global(.envelop__lid) {
+    fill: #000;
+    transform: scaleY(-1);
+  }
+
+  a:hover :global(.envelop__inner-lid) {
+    transition: all 150ms ease ease;
+    fill: var(--color-neutral-0);
+    transform: scaleY(-1);
+  }
+</style>

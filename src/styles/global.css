@@ -58,34 +58,140 @@ p {
   @apply text-base;
 }
 
+svg {
+  --color-primary-1: #f3c130;
+  --color-primary-2: #91731d;
+  --color-secondary-1: #000;
+  --color-neutral-0: #fff;
+  --color-neutral-1: #f5f5f5;
+  --color-neutral-2: #f0f0f0;
+  --color-neutral-3: #d9d9d9;
+  --color-neutral-4: #c4c4c4;
+  --color-neutral-5: #9d9d9d;
+  --color-neutral-6: #7b7b7b;
+  --color-neutral-7: #3d3d3d;
+  --color-neutral-8: #2b2b2b;
+  --color-neutral-9: #000;
+}
+
+.dark svg {
+  --color-primary-1: #574512;
+  --color-primary-2: #f8db83;
+  --color-secondary-1: #ffffffde;
+  --color-neutral-0: #121212;
+  --color-neutral-1: #1e1e1e;
+  --color-neutral-2: #222222;
+  --color-neutral-3: #262626;
+  --color-neutral-4: #2b2b2b;
+  --color-neutral-5: #303030;
+  --color-neutral-6: #363636;
+  --color-neutral-7: #3d3d3d;
+  --color-neutral-8: #4f4f4f;
+  --color-neutral-9: #8c8c8c;
+
+  --color-background: #262626;
+  --color-text: #ffffffde;
+  .svg-fill-neutral-0 {
+    fill: var(--color-neutral-0);
+  }
+  .svg-fill-neutral-1 {
+    fill: var(--color-neutral-1);
+  }
+  .svg-fill-neutral-2 {
+    fill: var(--color-neutral-2);
+  }
+  .svg-fill-neutral-3 {
+    fill: var(--color-neutral-3);
+  }
+  .svg-fill-neutral-4 {
+    fill: var(--color-neutral-4);
+  }
+  .svg-fill-neutral-5 {
+    fill: var(--color-neutral-5);
+  }
+  .svg-fill-neutral-6 {
+    fill: var(--color-neutral-6);
+  }
+  .svg-fill-neutral-7 {
+    fill: var(--color-neutral-7);
+  }
+  .svg-fill-neutral-8 {
+    fill: var(--color-neutral-8);
+  }
+  .svg-fill-neutral-9 {
+    fill: var(--color-neutral-9);
+  }
+  .svg-fill-primary {
+    fill: var(--color-primary-1);
+  }
+  .svg-fill-neutral-white {
+    fill: var(--color-text);
+  }
+  .svg-stroke-neutral-0 {
+    stroke: var(--color-neutral-0);
+  }
+  .svg-stroke-neutral-1 {
+    stroke: var(--color-neutral-1);
+  }
+  .svg-stroke-neutral-2 {
+    stroke: var(--color-neutral-2);
+  }
+  .svg-stroke-neutral-3 {
+    stroke: var(--color-neutral-3);
+  }
+  .svg-stroke-neutral-4 {
+    stroke: var(--color-neutral-4);
+  }
+  .svg-stroke-neutral-5 {
+    stroke: var(--color-neutral-5);
+  }
+  .svg-stroke-neutral-6 {
+    stroke: var(--color-neutral-6);
+  }
+  .svg-stroke-neutral-7 {
+    stroke: var(--color-neutral-7);
+  }
+  .svg-stroke-neutral-8 {
+    stroke: var(--color-neutral-8);
+  }
+  .svg-stroke-neutral-9 {
+    stroke: var(--color-neutral-9);
+  }
+  .svg-stroke-neutral-white {
+    stroke: var(--color-text);
+  }
+  .svg-stroke-primary {
+    stroke: var(--color-primary-1);
+  }
+}
+
 svg.illustration-xxs {
-  @apply w-full h-auto max-w-18;
+  @apply h-auto w-full max-w-18;
 }
 
 svg.illustration-xs {
-  @apply w-full h-auto max-h-32 max-w-32;
+  @apply h-auto max-h-32 w-full max-w-32;
 }
 
 svg.illustration-sm {
-  @apply w-full h-auto   max-h-40 max-w-40;
+  @apply h-auto max-h-40 w-full max-w-40;
 }
 
 svg.illustration-md {
-  @apply w-full h-auto max-w-48;
+  @apply h-auto w-full max-w-48;
 }
 
 svg.illustration-lg {
-  @apply w-full h-auto max-w-64;
+  @apply h-auto w-full max-w-64;
 }
 
 svg.illustration-xl {
-  @apply w-full h-auto max-w-80;
+  @apply h-auto w-full max-w-80;
 }
 
 svg.illustration-xxl {
-  @apply w-full h-auto max-w-96;
+  @apply h-auto w-full max-w-96;
 }
-
 
 /*
  :root {
@@ -121,20 +227,19 @@ svg.illustration-xxl {
 
     --transition-base: 0.3s ease;
     --transition-fast: 0.15s ease-in-out;
-
-    --color-primary-1: #f3c130;  Tailwind: yellow-400
-    --color-primary-2: #91731d;  Tailwind: yellow-700
-    --color-secondary-1: #000;  Tailwind: black
-    --color-neutral-0: #FFF;  Tailwind: white
-    --color-neutral-1: #f5f5f5;  Tailwind: gray-100
-    --color-neutral-2: #F0F0F0;  Tailwind: gray-200
-    --color-neutral-3: #d9d9d9;  Tailwind: gray-300
-    --color-neutral-4: #c4c4c4;  Tailwind: gray-400
-    --color-neutral-5: #9d9d9d;  Tailwind: gray-500
-    --color-neutral-6: #7b7b7b;  Tailwind: gray-600
-    --color-neutral-7: #3d3d3d;  Tailwind: gray-800
-    --color-neutral-8: #2B2B2B;  Tailwind: gray-900
-    --color-neutral-9: #000;  Tailwind: black
+  --color-primary-1: #f3c130;
+    --color-primary-2: #91731d;
+    --color-secondary-1: #000;
+    --color-neutral-0: #FFF;
+    --color-neutral-1: #f5f5f5;
+    --color-neutral-2: #F0F0F0;
+    --color-neutral-3: #d9d9d9;
+    --color-neutral-4: #c4c4c4;
+    --color-neutral-5: #9d9d9d;
+    --color-neutral-6: #7b7b7b;
+    --color-neutral-7: #3d3d3d;
+    --color-neutral-8: #2B2B2B;
+    --color-neutral-9: #000;
 
     --color-background: #F0F0F0;  Tailwind: gray-200
     --color-text: #000;  Tailwind: black
@@ -151,8 +256,8 @@ svg.illustration-xxl {
 
 .dark-mode {
     --color-primary-1: #574512;  Tailwind: yellow-900
-    --color-primary-2: #f8db83;  Tailwind: yellow-200
-    --color-secondary-1: #ffffffde;  Tailwind: white/opacity-87
+    --color-primary-2: #f8db83;
+    --color-secondary-1: #ffffffde;
     --color-neutral-0: #121212;  Tailwind: gray-950
     --color-neutral-1: #1e1e1e;  Tailwind: gray-900
     --color-neutral-2: #222222;  Tailwind: gray-900

@@ -4,22 +4,27 @@ import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 
+import ContactPhone from "@components/content/contact/ContactPhone.astro";
+import ContactEmail from "@components/content/contact/ContactEmail.astro";
+
 import IllustrationContact from "../assets/illustrations/contact-coffee.svg";
-import ContactPhone from "../assets/illustrations/contact-phone.svg";
-import ContactEmail from "../assets/illustrations/contact-email.svg";
 ---
 
 <Layout activePage="contact" title="Contact" description="TODO">
-  <Row>
-    <RowItem bgColor="bg-action-primary">
-      <a href="tel:"><ContactPhone class="illustration-xxs" />Call me</a>
+  <Row reversed extendedClass="md:h-100">
+    <RowItem
+      bgColor="bg-action-primary"
+      extendedClass="transition-padding duration-200 hover:pr-18 after:content-['o'] after:absolute after:top-[43%] after:right-3 after:text-4xl after:font-bold after:z-3 "
+    >
+      <ContactPhone />
     </RowItem>
-    <RowItem>
-      <a href="mailto:"
-        ><ContactEmail class="illustration-xxs" />Send a message</a
-      >
+    <RowItem
+      extendedClass="transition-padding duration-200 hover:pl-18 before:content-['r'] before:absolute before:top-[43%] before:left-3 before:text-4xl before:font-bold before:z-3 "
+    >
+      <ContactEmail />
     </RowItem>
   </Row>
+
   <Row reversed>
     <RowItem>
       <h2>Let's get a cup of coffee</h2>
