@@ -1,11 +1,12 @@
 ---
 import IconPhone from "@assets/illustrations/contact-phone.svg";
+import ContactDetail from "./ContactDetail.astro";
 ---
 
-<a href="tel:" class="flex flex-col items-center gap-4 text-2xl font-bold">
+<ContactDetail ContactType="phone">
   <IconPhone class="illustration-xxs" />
   Call me
-</a>
+</ContactDetail>
 
 <style>
   @keyframes ring {
@@ -41,7 +42,7 @@ import IconPhone from "@assets/illustrations/contact-phone.svg";
     }
   }
 
-  a:hover svg {
+  :global(.contact-link-phone:hover svg) {
     animation: ring 1s;
   }
 </style>

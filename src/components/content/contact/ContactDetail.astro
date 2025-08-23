@@ -1,0 +1,13 @@
+---
+import type { ContactType } from "@lib/obfuscate/obfuscate-contact-details";
+const { ContactType: ContactType } = Astro.props;
+---
+
+<a
+  href="#"
+  data-contact-type={ContactType}
+  class=`contact-link-${ContactType} flex flex-col items-center gap-4 text-2xl font-bold`
+>
+  <slot />
+</a>
+<script src="@lib/obfuscate/obfuscate-contact-details"></script>
