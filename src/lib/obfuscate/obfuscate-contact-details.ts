@@ -1,5 +1,7 @@
 export type ContactType = "email" | "phone";
 
+// This code will be obfuscated in the build step to hide email and phone from bots
+
 function getContact(anchorElement: HTMLAnchorElement): void {
   const contactType = anchorElement.getAttribute(
     "data-contact-type",
