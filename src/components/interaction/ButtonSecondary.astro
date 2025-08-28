@@ -1,0 +1,9 @@
+---
+const { extendedClass } = Astro.props;
+
+interface Props {
+  extendedClass?: string;
+}
+---
+
+<button class:list={["cursor-pointer", extendedClass]}><slot /> </button>

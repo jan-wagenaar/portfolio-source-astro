@@ -1,0 +1,30 @@
+---
+import ButtonSecondary from "./ButtonSecondary.astro";
+---
+
+<div class="accordion-group group flex flex-col gap-2">
+  <ButtonSecondary
+    extendedClass="invisible group-has-open:visible h-6 self-start my-4"
+  >
+    Collapse all</ButtonSecondary
+  >
+  <slot />
+</div>
+
+<script>
+  const groups = document.querySelectorAll<HTMLDivElement>(".accordion-group");
+
+  groups.forEach((group) => {
+    const button = group.querySelector<HTMLButtonElement>("button");
+    if (button) {
+      button.addEventListener("click", () => {
+        // Close all <details> that come after the button within this group
+        const subsequentDetails =
+          group.querySelectorAll<HTMLDetailsElement>("button ~ details");
+        subsequentDetails.forEach((detailsEl) => {
+          detailsEl.open = false;
+        });
+      });
+    }
+  });
+</script>

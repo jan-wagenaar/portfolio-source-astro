@@ -1,0 +1,23 @@
+---
+import { Icon } from "astro-icon/components";
+
+const { title } = Astro.props;
+---
+
+<details class="group flex flex-col gap-2">
+  <summary class="cursor-pointer list-none font-bold"
+    >{title}
+    <Icon
+      name="fa7-solid:chevron-down"
+      class="ml-2 inline-flex origin-center align-middle leading-none duration-100 will-change-transform group-open:rotate-180"
+    /></summary
+  >
+  <slot />
+</details>
+
+<style>
+  summary::marker,
+  summary::-webkit-details-marker {
+    display: none;
+  }
+</style>

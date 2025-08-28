@@ -7,7 +7,7 @@ import IllustrationHero from "@assets/illustrations/index-welcome.svg";
 import IllustrationProfile from "@assets/illustrations/index-profile.svg";
 import IllustrationHire from "@assets/illustrations/index-hire.svg";
 import IllustrationDevelop from "@assets/illustrations/index-developfaster.svg";
-import LinkButton from "@components/interaction/LinkButton.astro";
+import Link from "@components/interaction/Link.astro";
 import Container from "@layouts/Container.astro";
 ---
 
@@ -16,7 +16,7 @@ import Container from "@layouts/Container.astro";
     <RowItem>
       <h1>I like building</h1>
       <p>OutSystems applications to be specific.</p>
-      <LinkButton href="/projects">Checkout my projects</LinkButton>
+      <Link href="/projects">Checkout my projects</Link>
     </RowItem>
     <RowItem bgColor="bg-action-primary">
       <IllustrationHero class="illustration-xl" />
@@ -28,7 +28,7 @@ import Container from "@layouts/Container.astro";
       <h2 class="pb-6 text-center">
         Creative Low Code developer from Haarlem, the Netherlands.
       </h2>
-      <LinkButton href="/about">Get to know me</LinkButton>
+      <Link href="/about">Get to know me</Link>
     </RowItem>
   </Row>
   <Container>
@@ -39,7 +39,7 @@ import Container from "@layouts/Container.astro";
           Want to lift your company's app to a new level? I'm offering a fresh
           mind with a focus on usability, continuity and design.
         </p>
-        <LinkButton href="/contact">Let's talk</LinkButton>
+        <Link href="/contact">Let's talk</Link>
       </RowItem>
       <RowItem>
         <IllustrationHire class="illustration-xxl" />
