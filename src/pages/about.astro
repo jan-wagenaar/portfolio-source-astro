@@ -8,6 +8,7 @@ import { Picture } from "astro:assets";
 import Container from "@layouts/Container.astro";
 import Details from "@components/interaction/Details.astro";
 import DetailsGroup from "@components/interaction/DetailsGroup.astro";
+import { getCollection } from "astro:content";
 
 // Content
 import ProfilePicture from "@assets/images/profile-picture.jpg";
@@ -17,6 +18,8 @@ import HighlightLearning from "@assets/illustrations/about-highlight-learning.sv
 import AboutSkills from "@assets/illustrations/about-skills.svg";
 import AboutExperience from "@assets/illustrations/about-experience.svg";
 import AboutEducation from "@assets/illustrations/about-education.svg";
+
+const allSkills = await getCollection("skills");
 ---
 
 <Layout activePage="about" title="About" description="TODO">
@@ -58,7 +61,15 @@ import AboutEducation from "@assets/illustrations/about-education.svg";
     <Row>
       <RowItem>
         <h3>Skills</h3>
-        <p>To be determined</p>
+        <ul>
+          {
+            allSkills.map((skill) => (
+              <li>
+                {skill.data.name} – {skill.data.skillLevel}
+              </li>
+            ))
+          }
+        </ul>
       </RowItem>
       <RowItem>
         <AboutSkills class="illustration-xxl" />

@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "Outsystems Traditional Web", "skillLevel": "Advanced" },
+  { "id": 2, "name": "Outsystems Reactive", "skillLevel": "Advanced" },
+  { "id": 3, "name": "Outsystems Mobile", "skillLevel": "Intermediate" },
+  { "id": 4, "name": "JavaScript ES6", "skillLevel": "Intermediate" },
+  { "id": 5, "name": "React", "skillLevel": "Intermediate" },
+  { "id": 6, "name": "SQL", "skillLevel": "Advanced" },
+  { "id": 7, "name": "Adobe Illustrator", "skillLevel": "Intermediate" }
+]
