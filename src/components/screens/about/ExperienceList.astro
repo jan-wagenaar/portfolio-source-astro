@@ -1,0 +1,11 @@
+---
+import { getCollection } from "astro:content";
+import AccordionGroup from "@components/interaction/AccordionGroup.astro";
+import ExperienceItem from "@components/screens/about/ExperienceItem.astro";
+
+const allExperience = await getCollection("experience");
+---
+
+<AccordionGroup>
+  {allExperience.map((item) => <ExperienceItem Item={item} />)}
+</AccordionGroup>
