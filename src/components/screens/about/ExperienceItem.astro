@@ -1,0 +1,27 @@
+---
+import { render } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+
+import Accordion from "@components/interaction/Accordion.astro";
+import Tag from "@components/content/Tag.astro";
+
+interface Props {
+  Item: CollectionEntry<"experience">;
+}
+
+const { Item } = Astro.props;
+
+if (!Item) {
+  throw new Error("Item is required in experience items");
+}
+
+const { Content } = await render(Item);
+---
+
+<Accordion title={Item.data.company}>
+  <div class="flex flex-col items-start gap-4">
+    <span>{Item.data.startDate} - {Item.data.endDate}</span>
+    <Tag>{Item.data.role}</Tag>
+    <Content />
+  </div>
+</Accordion>

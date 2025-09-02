@@ -6,9 +6,6 @@ import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import { Picture } from "astro:assets";
 import Container from "@layouts/Container.astro";
-import Details from "@components/interaction/Details.astro";
-import DetailsGroup from "@components/interaction/DetailsGroup.astro";
-import { getCollection } from "astro:content";
 
 // Content
 import ProfilePicture from "@assets/images/profile-picture.jpg";
@@ -18,8 +15,8 @@ import HighlightLearning from "@assets/illustrations/about-highlight-learning.sv
 import AboutSkills from "@assets/illustrations/about-skills.svg";
 import AboutExperience from "@assets/illustrations/about-experience.svg";
 import AboutEducation from "@assets/illustrations/about-education.svg";
-
-const allSkills = await getCollection("skills");
+import SkillsList from "@components/screens/about/SkillsList.astro";
+import ExperienceList from "@components/screens/about/ExperienceList.astro";
 ---
 
 <Layout activePage="about" title="About" description="TODO">
@@ -61,15 +58,7 @@ const allSkills = await getCollection("skills");
     <Row>
       <RowItem>
         <h3>Skills</h3>
-        <ul>
-          {
-            allSkills.map((skill) => (
-              <li>
-                {skill.data.name} – {skill.data.skillLevel}
-              </li>
-            ))
-          }
-        </ul>
+        <SkillsList />
       </RowItem>
       <RowItem>
         <AboutSkills class="illustration-xxl" />
@@ -79,36 +68,9 @@ const allSkills = await getCollection("skills");
       <RowItem>
         <AboutExperience class="illustration-xxl" />
       </RowItem>
-      <RowItem>
+      <RowItem extendedClass="*:min-w-[45ch]">
         <h3>Experience</h3>
-        <p>To be determined</p>
-        <DetailsGroup>
-          <Details title="Test">
-            <p>This is hidden content</p>
-          </Details>
-          <Details title="Test">
-            <p>This is hidden content</p>
-          </Details>
-        </DetailsGroup>
-        <DetailsGroup>
-          <Details title="Test">
-            <p>This is hidden content</p>
-          </Details>
-          <Details
-            title="This is a very long title to see how it behaves and how it wraps to the next line"
-          >
-            <p>
-              I had the opportunity to intern at Masters that matter, a
-              foundation that works on solving social problems. My main project
-              was 'COMMUNITY PLASTICS', which involved collecting and processing
-              plastic waste from the local community. I experimented with
-              different ways of transforming the plastic into new and beautiful
-              products, which I designed myself. I also established a network of
-              local sources for the plastic materials, and created a brand
-              identity for 'COMMUNITY PLASTICS'.
-            </p>
-          </Details>
-        </DetailsGroup>
+        <ExperienceList />
       </RowItem>
     </Row>
     <Row>

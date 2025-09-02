@@ -1,0 +1,17 @@
+---
+import { getCollection } from "astro:content";
+
+const allSkills = await getCollection("skills");
+---
+
+<ul>
+  {
+    allSkills.map((skill) => (
+      <li class="flex">
+        <span class="font-bold">{skill.data.name}</span>
+        <div class="mx-2 h-[0.75lh] min-w-8 flex-1 border-b border-dashed border-gray-300" />
+        <span>{skill.data.skillLevel}</span>
+      </li>
+    ))
+  }
+</ul>
