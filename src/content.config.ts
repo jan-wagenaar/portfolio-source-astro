@@ -14,4 +14,9 @@ const experience = defineCollection({
   // TODO:schema: /* ... */
 });
 
-export const collections = { skills, experience };
+const education = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/data/education" }),
+  // TODO:schema: /* ... */
+});
+
+export const collections = { skills, experience, education };

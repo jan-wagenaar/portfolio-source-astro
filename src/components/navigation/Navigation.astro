@@ -1,19 +1,11 @@
 ---
 import MenuLogo from "./MenuLogo.astro";
 import Menu from "./Menu.astro";
-
-import type { Page } from "@app-types/navigation";
-
-interface Props {
-  activePage: Page;
-}
-
-const { activePage } = Astro.props;
 ---
 
 <header
   class="fixed bottom-0 z-100 flex h-12 w-full items-center overflow-hidden px-8 select-none md:relative md:h-18 md:overflow-visible md:px-24"
 >
   <MenuLogo />
-  <Menu activePage={activePage} />
+  <Menu />
 </header>
