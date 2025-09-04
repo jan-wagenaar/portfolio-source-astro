@@ -1,17 +1,17 @@
 ---
 interface Props {
-  isActive: boolean;
   href: string;
 }
 
-const { isActive, href } = Astro.props;
+const { href } = Astro.props;
+const currentPath = Astro.url.pathname;
 ---
 
 <li>
   <a
     href={href}
     class="relative z-0 inline-block font-bold uppercase"
-    data-activelink={isActive}
+    aria-current={currentPath === href ? "page" : "false"}
   >
     <slot />
   </a>
@@ -39,7 +39,7 @@ const { isActive, href } = Astro.props;
     width: calc(100% + 0.6rem);
   }
 
-  a[data-activelink="true"]::after {
+  a[aria-current="page"]::after {
     width: calc(100% + 0.6rem);
   }
 </style>
