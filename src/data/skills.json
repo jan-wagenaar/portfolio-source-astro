@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "name": "Outsystems Traditional Web",
+    "level": "Advanced",
+    "order": 1,
+    "organizationURL": "https://www.outsystems.com/"
+  },
+  {
+    "id": 2,
+    "name": "Outsystems Reactive",
+    "level": "Advanced",
+    "order": 2,
+    "organizationURL": "https://www.outsystems.com/"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript ES6",
+    "level": "Intermediate",
+    "order": 4,
+    "organizationURL": "https://www.w3schools.com/Js/js_es6.asp"
+  },
+  {
+    "id": 4,
+    "name": "React",
+    "level": "Intermediate",
+    "order": 5,
+    "organizationURL": "https://reactjs.org/"
+  },
+  {
+    "id": 5,
+    "name": "SQL",
+    "level": "Advanced",
+    "order": 6,
+    "organizationURL": "https://www.mysql.com/"
+  },
+  {
+    "id": 6,
+    "name": "Adobe Illustrator",
+    "level": "Intermediate",
+    "order": 7,
+    "organizationURL": "https://www.adobe.com/nl/"
+  },
+  {
+    "id": 7,
+    "name": "Outsystems Mobile",
+    "level": "Intermediate",
+    "order": 3,
+    "organizationURL": "https://outsystems.com"
+  },
+  {
+    "id": 15,
+    "name": "Outsystems Traditional Web",
+    "level": "Advanced",
+    "order": 1,
+    "organizationURL": "https://www.outsystems.com/"
+  },
+  {
+    "id": 16,
+    "name": "Outsystems Reactive",
+    "level": "Advanced",
+    "order": 2,
+    "organizationURL": "https://www.outsystems.com/"
+  },
+  {
+    "id": 17,
+    "name": "JavaScript ES6",
+    "level": "Intermediate",
+    "order": 4,
+    "organizationURL": "https://www.w3schools.com/Js/js_es6.asp"
+  },
+  {
+    "id": 18,
+    "name": "React",
+    "level": "Intermediate",
+    "order": 5,
+    "organizationURL": "https://reactjs.org/"
+  },
+  {
+    "id": 19,
+    "name": "SQL",
+    "level": "Advanced",
+    "order": 6,
+    "organizationURL": "https://www.mysql.com/"
+  },
+  {
+    "id": 20,
+    "name": "Adobe Illustrator",
+    "level": "Intermediate",
+    "order": 7,
+    "organizationURL": "https://www.adobe.com/nl/"
+  },
+  {
+    "id": 21,
+    "name": "Outsystems Mobile",
+    "level": "Intermediate",
+    "order": 3,
+    "organizationURL": "https://outsystems.com"
+  }
+]

@@ -17,6 +17,7 @@ import AboutExperience from "@assets/illustrations/about-experience.svg";
 import AboutEducation from "@assets/illustrations/about-education.svg";
 import SkillsList from "@components/screens/about/SkillsList.astro";
 import ExperienceList from "@components/screens/about/ExperienceList.astro";
+import EducationList from "@components/screens/about/EducationList.astro";
 ---
 
 <Layout title="About" description="TODO">
@@ -76,7 +77,7 @@ import ExperienceList from "@components/screens/about/ExperienceList.astro";
     <Row>
       <RowItem>
         <h3>Education</h3>
-        <p>To be determined</p>
+        <EducationList />
       </RowItem>
       <RowItem>
         <AboutEducation class="illustration-xxl" />
