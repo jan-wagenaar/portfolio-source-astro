@@ -6,7 +6,7 @@ const { ContactType: ContactType } = Astro.props;
 <a
   href="#"
   data-contact-type={ContactType}
-  class=`contact-link-${ContactType} flex flex-col items-center gap-4 text-2xl font-bold`
+  class=`contact-link-${ContactType} flex flex-col items-center gap-4 text-2xl font-bold cursor-pointer`
 >
   <slot />
 </a>

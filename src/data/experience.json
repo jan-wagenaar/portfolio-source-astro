@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "jobTitle": "Intern Product designer",
+    "organizationName": "Masters that Matter",
+    "organizationURL": "http://www.mastersthatmatter.com/",
+    "startedOn": "2016-01-31",
+    "leftOn": "2016-12-30",
+    "description": "I had the opportunity to intern at Masters that matter, a foundation that works on solving social problems. My main project was 'COMMUNITY PLASTICS', which involved collecting and processing plastic waste from the local community. I experimented with different ways of transforming the plastic into new and beautiful products, which I designed myself. I also established a network of local sources for the plastic materials, and created a brand identity for 'COMMUNITY PLASTICS'."
+  },
+  {
+    "id": 2,
+    "jobTitle": "IT Support Engineer",
+    "organizationName": "Qiss IT",
+    "organizationURL": "https://www.qiss-it.nl/",
+    "startedOn": "2019-01-31",
+    "leftOn": "2020-09-30",
+    "description": "Building upon my fundamental IT support knowledge, I started to develop a solid foundation of technical skills and customer service as consultant at Rijk Zwaan. Some of the advanced topics I have learned include MobileIron, a mobile device management tool and Ivanti Automation, which can be provision and automate software. I have also supported Rijk Zwaan's users with various technical issues and enjoyed the personal contact with them. One of my achievements was managing a project to migrate laptops to Windows 10. Additionally, I gained experience in troubleshooting and writing documentation for IT systems and procedures."
+  },
+  {
+    "id": 3,
+    "jobTitle": "Outsystems Developer",
+    "organizationName": "Rijk Zwaan",
+    "organizationURL": "https://www.rijkzwaan.nl/",
+    "startedOn": "2020-08-31",
+    "leftOn": "2023-10-31",
+    "description": "Had the opportunity to work for Rijk Zwaan, a global leader in vegetable seed production. I have created and maintained more than 15 applications for various departments, using Traditional Web, Reactive and Mobile. I have faced many exciting technical challenges and learned to work effectively in a SCRUM environment. I value my team members and our collaborative approach to ensure code quality and clear roles."
+  },
+  {
+    "id": 4,
+    "jobTitle": "ICT Service desk employee",
+    "organizationName": "Zuidwester",
+    "organizationURL": "https://www.zuidwester.org/",
+    "startedOn": "2017-08-31",
+    "leftOn": "2019-01-31",
+    "description": "I was part of the Zuidwester's small IT team, a non-profit organization that supports and cares for individuals with intellectual disabilities. As a Service Desk employee, my main tasks included managing devices and workspaces, providing local IT support, and conducting training sessions. One project that I'm proud of is the migration of 1500 users to Office365. Working with a small team, we planned and oversaw the smooth transition with our supplier. This involved coming up with a migration strategy, scheduling deployment dates, and delivering on-site training."
+  },
+  {
+    "id": 5,
+    "jobTitle": "DevOps Engineer",
+    "organizationName": "Ahold Delhaize",
+    "organizationURL": null,
+    "startedOn": "2023-11-01",
+    "leftOn": null,
+    "description": "Currently working for Ahold Delhaize."
+  }
+]

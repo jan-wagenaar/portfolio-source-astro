@@ -1,0 +1,24 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+import Accordion from "@components/interaction/Accordion.astro";
+import Tag from "@components/content/Tag.astro";
+
+interface Props {
+  Item: CollectionEntry<"education">;
+}
+
+const { Item } = Astro.props;
+
+if (!Item) {
+  throw new Error("Item is required in education items");
+}
+---
+
+<Accordion title={Item.data.name}>
+  <div class="flex flex-col items-start gap-4">
+    <span>{Item.data.date}</span>
+    <Tag>{Item.data.organizationName}</Tag>
+    <p>{Item.data.description}</p>
+  </div>
+</Accordion>

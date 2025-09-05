@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Architecture Specialist (Outsystems 11)",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com",
+    "description": "Using Outsystems platform, I can design, build and maintain a good architectural landscape of Outsystems applications. This is proven by my Outsystems Architecture Specialist certification, which I have successfully completed. It taught me how to ensure high-quality, scalable and secure solutions by applying best practices, patterns and principles.",
+    "date": "2021-12-15"
+  },
+  {
+    "id": 2,
+    "name": "Associate Reactive Developer (Outsystems 11)",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com",
+    "description": "I completed the Associate Reactive Developer course, which covers the fundamentals of Reactive web development with Outsystems 11. I learned how to use Outsystems to create Reactive web apps that are fast, responsive and scalable, as well as how to apply best practices and patterns for Reactive web development.",
+    "date": "2021-11-13"
+  },
+  {
+    "id": 3,
+    "name": "Mobile Developer Specialist (OutSystems 11)",
+    "organizationName": "OutSystems",
+    "organizationURL": "https://www.outsystems.com",
+    "description": "Going beyond the basics of building Outsystems applications. Certified for the Mobile Developer Specialist course, which focuses on the developing native apps with offline scenarios.",
+    "date": "2021-10-10"
+  },
+  {
+    "id": 4,
+    "name": "Professional Scrum Master",
+    "organizationName": "Prowareness",
+    "organizationURL": "https://www.prowareness.nl/",
+    "description": "Certified for Professional Scrum Master 1 course. Learned more about topics as Agile work processes, SCRUM roles and responsibilities.",
+    "date": "2021-01-31"
+  },
+  {
+    "id": 5,
+    "name": "Web Development skill path",
+    "organizationName": "CodeAcademy.com",
+    "organizationURL": "https://www.codecademy.com/",
+    "description": "Followed the Web development course path. Learning Javascript, CSS & HTML. See my work to see what I've made so far!",
+    "date": "2020-12-19"
+  },
+  {
+    "id": 6,
+    "name": "Associate Traditional Web developer (Outsystems 11)",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com",
+    "description": "Certified for the Traditional Web developer course. Able to build web apps based on Outsystems 11.",
+    "date": "2020-01-31"
+  },
+  {
+    "id": 7,
+    "name": "MS300: Managing Office 365",
+    "organizationName": "PeopleCert",
+    "organizationURL": "https://www.peoplecert.org/",
+    "description": "Earned MS300 certification for deploying and managing Office365 at PeopleCert.",
+    "date": "2019-12-30"
+  },
+  {
+    "id": 8,
+    "name": "ITIL V3",
+    "organizationName": "PeopleCert",
+    "organizationURL": "https://www.peoplecert.org/",
+    "description": "Earned ITIL V3 certification for managing IT business processes at Microsoft.",
+    "date": "2019-05-31"
+  },
+  {
+    "id": 9,
+    "name": "HBO Bachelor of Arts: Product design",
+    "organizationName": "Willem de Kooning Academie, Rotterdam",
+    "organizationURL": "https://www.wdka.nl/",
+    "description": "Graduated at HBO bachelor Product designer at Willem the Kooning Academy. Learned managing creative processes like prototyping, testing and researching a target audience.",
+    "date": "2017-05-31"
+  },
+  {
+    "id": 10,
+    "name": "HAVO: Senior general secondary education",
+    "organizationName": "CSG Prints Maurits",
+    "organizationURL": "https://www.csgpm.nl/",
+    "description": "Graduated at HAVO at CSG Prins Maurits.",
+    "date": "2012-06-30"
+  },
+  {
+    "id": 11,
+    "name": "Professional Traditional Web Developer",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com",
+    "description": "I have successfully passed the Professional Traditional Web Developer exam, which demonstrates my proficiency in advanced development topics such as integrations, architecture and performance. This exam covers a wide range of skills and knowledge that are essential for building high-quality web applications. I look forward to explore what new opportunities this opens up.",
+    "date": "2022-05-06"
+  },
+  {
+    "id": 12,
+    "name": "Expert Traditional Web Developer",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com/",
+    "description": "I have successfully completed the Expert Traditional Web Developer certification exam. This certification demonstrates my proficiency in OutSystems Traditional Web development, including various aspects such as environment configuration, development best practices, architecture and asynchronous processes. I have the skills and knowledge to design and architect quality solutions autonomously using OutSystems.",
+    "date": "2022-06-24"
+  },
+  {
+    "id": 13,
+    "name": "Security Specialist",
+    "organizationName": "Outsystems",
+    "organizationURL": "https://www.outsystems.com/",
+    "description": "Through this course, I gained a solid grasp of the security principles and techniques that apply to Outsystems development. I learned how to protect the data, logic and users of my applications from common threats and vulnerabilities. I also acquired the skills to implement secure authentication, authorization, encryption, and auditing in my projects. By applying these best practices, I can ensure that my applications meet the highest standards of trust and reliability.",
+    "date": "2023-04-17"
+  }
+]

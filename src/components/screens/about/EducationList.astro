@@ -1,0 +1,11 @@
+---
+import { getCollection } from "astro:content";
+import AccordionGroup from "@components/interaction/AccordionGroup.astro";
+import EducationItem from "@components/screens/about/EducationItem.astro";
+
+const allEducation = await getCollection("education");
+---
+
+<AccordionGroup>
+  {allEducation.map((item) => <EducationItem Item={item} />)}
+</AccordionGroup>
