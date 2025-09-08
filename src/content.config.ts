@@ -1,8 +1,8 @@
 import { defineCollection, z } from "astro:content";
-import { file } from "astro/loaders"; // Not available with legacy API
+import { glob, file } from "astro/loaders";
 
 const skills = defineCollection({
-  loader: file("src/data/skills.json"),
+  loader: file("src/content/skills.json"),
   schema: z.object({
     id: z.number().int(),
     name: z.string(),
@@ -13,7 +13,7 @@ const skills = defineCollection({
 });
 
 const experience = defineCollection({
-  loader: file("src/data/experience.json"),
+  loader: file("src/content/experience.json"),
   schema: z.object({
     id: z.number().int(),
     jobTitle: z.string(),
@@ -26,7 +26,7 @@ const experience = defineCollection({
 });
 
 const education = defineCollection({
-  loader: file("src/data/education.json"),
+  loader: file("src/content/education.json"),
   schema: z.object({
     id: z.number().int(),
     name: z.string(),
@@ -37,4 +37,30 @@ const education = defineCollection({
   }),
 });
 
-export const collections = { skills, experience, education };
+const work = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/work" }),
+  schema: z.object({
+    slug: z.string(),
+    name: z.string(),
+    demoURL: z.string().optional(),
+    createdAt: z.string().datetime(),
+    updatedAt: z.string().datetime(),
+  }),
+});
+
+const posts = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/posts" }),
+  schema: z.object({
+    slug: z.string(),
+    title: z.string(),
+    createdAt: z.string().datetime(),
+    updatedAt: z.string().datetime(),
+    SEO: z.object({
+      metaTitle: z.string().max(60).optional(),
+      metaDescription: z.string().max(160).optional(),
+      keywords: z.string()
+    }),
+  }),
+});
+
+export const collections = { skills, experience, education, work, posts };

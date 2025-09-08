@@ -1,7 +1,6 @@
 ---
 slug: "record-delete-guardian"
 name: "Record Delete Guardian"
-demoURL: null
 createdAt: "2024-06-11T17:33:05.802Z"
 updatedAt: "2024-06-11T18:11:49.701Z"
 ---
