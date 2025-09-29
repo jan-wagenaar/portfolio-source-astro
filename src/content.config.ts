@@ -50,18 +50,19 @@ const work = defineCollection({
 
 const posts = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/posts" }),
-  schema: z.object({
-    slug: z.string(),
-    title: z.string(),
-    createdAt: z.string().datetime(),
-    updatedAt: z.string().datetime(),
-    SEO: z.object({
-      metaTitle: z.string().max(60).optional(),
-      metaDescription: z.string().max(160).optional(),
-      keywords: z.string(),
+  schema: ({ image }) =>
+    z.object({
+      slug: z.string(),
+      title: z.string(),
+      createdAt: z.string().datetime(),
+      updatedAt: z.string().datetime(),
+      SEO: z.object({
+        metaTitle: z.string().max(60).optional(),
+        metaDescription: z.string().max(160).optional(),
+        keywords: z.string(),
+      }),
+      cover: image().optional(),
     }),
-    cover: z.string().optional(),
-  }),
 });
 
 export const collections = { skills, experience, education, work, posts };

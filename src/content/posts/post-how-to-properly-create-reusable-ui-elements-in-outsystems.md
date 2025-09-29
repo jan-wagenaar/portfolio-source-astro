@@ -7,7 +7,7 @@ SEO:
   metaTitle: "How to properly create reusable UI elements in Outsystems"
   metaDescription: "Outsystems can help you create reusable UI widgets. All it requires is some discipline and a little CSS knowledge."
   keywords: "reusability, components, CSS, frontend developing, development"
-cover: "img/cover_Service_Studio_cover_844d701bc4.png"
+cover: "./img/cover_Service_Studio_cover_844d701bc4.png"
 ---
 
 **Outsystems provides multiple ways to style UI elements, but you shouldn't use all of them. Luckily, Outsystems can help you create reusable UI widgets. All it requires is some discipline and a little CSS knowledge.**

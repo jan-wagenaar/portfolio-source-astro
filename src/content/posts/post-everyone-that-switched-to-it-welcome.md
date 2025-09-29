@@ -7,7 +7,7 @@ SEO:
   metaTitle: "Everyone that switched to IT, welcome!"
   metaDescription: "IT profits from the influx of new mindsets, genders and skills. Let's show technology is for everyone. "
   keywords: "equality, embrace, it, workforce, women"
-cover: "img/cover_fbfc61aa44.png"
+cover: "./img/cover_fbfc61aa44.png"
 ---
 
 With COVID as an accelerator, a reasonable amount of people made a career switch to IT and I can see why. Let me share my experience and explain why we should celebrate that.

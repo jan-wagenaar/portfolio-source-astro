@@ -7,7 +7,7 @@ SEO:
   metaTitle: "Customizing Charts in OutSystems with JavaScript"
   metaDescription: "Learn how to customize OutSystems Charts using JavaScript and HighCharts to unlock advanced features like tooltip formatting in your OutSystems app.."
   keywords: "OutSystems Charts, HighCharts OutSystems, customize charts OutSystems, OutSystems JavaScript, OutSystems Chart API, HighCharts customization, OutSystems data visualization, OutSystems updateProviderConfigs, HighCharts update method, OutSystems chart formatting, OutSystems advanced charts, OutSystems tooltip customization, HighCharts JSON config, OutSystems UI customization, OutSystems chart extensions, OutSystems low-code customization, HighCharts OutSystems integration, OutSystems graph customization, OutSystems dashboard enhancements, OutSystems chart tutorial"
-cover: "img/cover_cd44f1762b.png"
+cover: "./img/cover_cd44f1762b.png"
 ---
 
 **OutSystems Charts makes it easy to visualize data, but what if you need more control—like advanced tooltips, dynamic updates, or custom interactions? Since it’s built on HighCharts, you can unlock a wide range of features using JavaScript. Let's take your graphs from a "nice.." to a "whoa!".**

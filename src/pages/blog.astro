@@ -1,22 +1,40 @@
 ---
+import { Picture } from "astro:assets";
+import { getCollection } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
-import { getCollection } from "astro:content";
 
 const posts = await getCollection("posts");
+const sortedPosts = posts.sort(
+  (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
+);
 ---
 
 <Layout title="Blog" description="TODO">
   <Row>
     <RowItem>
       <h1>Blog</h1>
-
       <ul>
         {
-          posts.map((post) => (
+          sortedPosts.map((post) => (
             <li>
-              <a href={`/blog/${post.data.slug}`}>{post.data.title}</a>
+              <a
+                class="mb-4 flex items-center gap-4"
+                href={`/blog/${post.data.slug}`}
+              >
+                {post.data.cover && (
+                  <Picture
+                    src={post.data.cover}
+                    alt={post.data.title}
+                    layout="fixed"
+                    width={200}
+                    height={100}
+                    class="object-cover"
+                  />
+                )}
+                {post.data.title}
+              </a>
             </li>
           ))
         }

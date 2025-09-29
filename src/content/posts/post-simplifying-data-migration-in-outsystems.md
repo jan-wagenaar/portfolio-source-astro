@@ -7,7 +7,7 @@ SEO:
   metaTitle: "Simplifying data migration in Outsystems"
   metaDescription: "Discover how you can use Record Delete Guardian Forge component to help you migrate data."
   keywords: "Data migration, Record Delete Guardian, Low code development, Forge Component, Database management, Foreign key constraints, Data dependencies, User management, Duplicate user, Data cleanup, Outsystems metamodel, SQL queries, Data references, Data integrity, Data management tools, Developer tools, Data migration strategies, Database maintenance, Record management, Data manipulation"
-cover: "img/cover_11bb712cc6.png"
+cover: "./img/cover_11bb712cc6.png"
 ---
 
 **Ever tried to delete an user, but ran into foreign key constraint errors? Deleting records can extremely frustrating. Especially when you have other entities referencing your record, forcing you to query all of those tables. That's annoying if you have a few, let alone if it's heavily used throughout your environment. But, *there's an app for that*, or rather: a Forge component. In this quick tutorial I will show you how you can use Record Delete Guardian to check references across tables.**
