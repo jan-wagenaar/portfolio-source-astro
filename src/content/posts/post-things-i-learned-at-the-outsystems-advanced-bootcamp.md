@@ -7,6 +7,7 @@ SEO:
   metaTitle: "Things I learned at the Outsystems Advanced bootcamp"
   metaDescription: "Sharing my experience of the Outsystems Advanced bootcamp"
   keywords: "Outsystems, bootcamp, advanced bootcamp, course, exam, developer, course experience, best practices"
+cover: "img/cover_492a1363b7_7db9e4d317.png"
 ---
 
 **The Outsystems Advanced bootcamp is a deep dive in the entire Outsystems ecosystem. In the past week I attended it at [Transfer Solutions](https://www.transfer-solutions.com/). It has been a great learning experience, ranging from small tips to best practices and more conceptual topics. I’m happy to share a few with you.**

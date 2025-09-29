@@ -19,7 +19,6 @@ export default defineConfig({
           controlFlowFlatteningThreshold: 1,
           stringArray: true,
           stringArrayEncoding: ["rc4"],
-          // forceTransformStrings: ["'email@janwagenaar.nl'"],
           stringArrayThreshold: 1,
           splitStrings: true,
           splitStringsChunkLength: 5,

@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from "astro:content";
+import Layout from "@layouts/Layout.astro";
+import Row from "@layouts/Row.astro";
+import RowItem from "@layouts/RowItem.astro";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("posts");
+  return posts.map((post) => ({
+    params: { slug: post.data.slug },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Layout title="Blog" description="TODO">
+  <Row>
+    <RowItem>
+      <h1>{post.data.title}</h1>
+      <Content />
+    </RowItem>
+  </Row>
+</Layout>

@@ -7,6 +7,7 @@ SEO:
   metaTitle: "Optimizing OutSystems Timers according Best Practices"
   metaDescription: "Master OutSystems timers: Optimize performance & reliability with essential tips. Prevent timeouts, avoid repeating work, & ensure data integrity."
   keywords: "OutSystems timers, Timer best practices, Timer optimization, Timer reliability, Prevent timeouts, Avoid repeating work, Data integrity, Hybrid timers, Process concurrency, Light Processes, Asynchronous processing, Batch processing, Error handling, Timer scheduling, Timer performance, OutSystems development tips, Timer implementation, Timed actions, Timeout prevention, Timer efficiency"
+cover: "img/cover_outsystems_timer_best_practices_cover_e2af488398.png"
 ---
 
 **Timers in OutSystems are a powerful tool for triggering actions and processes on a specific schedule. As a developer, you\'ll frequently encounter them in your applications. However, what distinguishes a great timer from the rest? Let\'s explore some best practices to ensure efficient and reliable timer usage.**

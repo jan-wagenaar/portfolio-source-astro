@@ -2,12 +2,25 @@
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
+import { getCollection } from "astro:content";
+
+const posts = await getCollection("posts");
 ---
 
 <Layout title="Blog" description="TODO">
   <Row>
     <RowItem>
       <h1>Blog</h1>
+
+      <ul>
+        {
+          posts.map((post) => (
+            <li>
+              <a href={`/blog/${post.data.slug}`}>{post.data.title}</a>
+            </li>
+          ))
+        }
+      </ul>
     </RowItem>
   </Row>
 </Layout>

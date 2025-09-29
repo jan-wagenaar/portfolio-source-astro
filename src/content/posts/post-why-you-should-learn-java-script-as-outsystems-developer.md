@@ -7,6 +7,7 @@ SEO:
   metaTitle: "Why you should learn JavaScript as Outsystems developer"
   metaDescription: "Today I want to dive deeper in the internals of the Outsystems frontend interface."
   keywords: "Outsystems, developer, React, development patterns, learn"
+cover: "img/cover_51879cc522_69c5df568d.png"
 ---
 
 **Today I want to dive deeper in the internals of the Outsystems frontend interface. We will learn about React and how its mental models are affecting the way you develop.**
