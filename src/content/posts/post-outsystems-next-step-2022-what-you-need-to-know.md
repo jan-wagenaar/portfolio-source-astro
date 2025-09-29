@@ -7,7 +7,7 @@ SEO:
   metaTitle: "What you need to know about Outsystems Next Step 2022"
   metaDescription: "I will be giving a short recap of the Next Step 2022 conference from Outsystems. Topics include Project Neo, improved AI and platform extensibility."
   keywords: "Next Step 2022, conference, Outsystems, Project Neo, Improved AI, platform extensibility, IDE, Architecture dashboard, AI Mentor Systems, Outsystems Developer Cloud, ODC"
-cover: "img/cover_Outsystems_Nextstep_2022_728e53c4b5.png"
+cover: "./img/cover_Outsystems_Nextstep_2022_728e53c4b5.png"
 ---
 
 **This week Outsystems held its annual conference, NextStep. It’s that moment that new features are revealed and best practices are showcased. I have attended the hybrid viewing party in Utrecht, the Netherlands. In the case you missed it, I’m happy to give you a recap of the highlights.**

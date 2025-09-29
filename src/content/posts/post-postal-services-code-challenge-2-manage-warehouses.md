@@ -7,7 +7,7 @@ SEO:
   metaTitle: "Postal Services code challenge #2 - Manage warehouses"
   metaDescription: "In this series, we are building a number of services for a parcel company. Today we are building a form for registering and managing of warehouses."
   keywords: "code challenge, micro services, learn, user stories, development, postal company, backend, senior developer, advanced challenge"
-cover: "img/cover_Postal_Services_Code_challenge_cover_d28fb9689f.png"
+cover: "./img/cover_Postal_Services_Code_challenge_cover_d28fb9689f.png"
 ---
 
 **In this series, we are building a number of services for a parcel company. Today we are building a prerequisite for sending parcels, the registering and managing of warehouses. If you have not followed the [setup of this challenge](https://jan-wagenaar.nl/blog/code-challenge-postal-services-1/), please do that first. Let's get started!**

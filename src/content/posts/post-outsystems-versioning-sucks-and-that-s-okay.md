@@ -7,7 +7,7 @@ SEO:
   metaTitle: "Outsystems versioning sucks, and that’s okay"
   metaDescription: "Why Outsystems' versioning control is simple and how to deal with it."
   keywords: "Outsystems versioning, Branching limitations, Trunk-based system, Merge conflicts, Application deployment, Tagging versions, Personal area testing, Mendix comparison, Feature toggles, Site properties, Release strategies, Agile development, SCRUM practices"
-cover: "img/cover_043e433a44.png"
+cover: "./img/cover_043e433a44.png"
 ---
 
 **If you have been working longer with Outsystems, you may know that it's versioning system is quite simple. In my opinion, it sucks. Outsystems lacks support for branches, the ability to run multiple versions concurrently, or a local development server. That may be okay, let's dive into it's strengths and weaknesses.**
