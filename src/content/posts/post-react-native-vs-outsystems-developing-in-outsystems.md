@@ -7,6 +7,7 @@ SEO:
   metaTitle: "React Native vs. low code - developing in Outsystems"
   metaDescription: "Compare developer experience of Low Code to React Native."
   keywords: "tutorial, outsystems, build an app, developer experience, development, mobile app, pwa"
+cover: "img/cover_react_vs_lowcode_cover_bdb2cc232e.png"
 ---
 
 **In this series I will be comparing the developer experience of React Native and the low code platform Outsystems. We've made a [demo app in Reactive Native](/blog/react-native-vs-low-code-developing-in-react-native/) now we will build the same sample app in [Outsystems](www.outsystems.com). A low code development tool which supports both mobile and web applications. Building the app in both tools gives you a chance to compare the developer experience. After building the app, we will test the functionality. This can either be done on web or your own mobile phone.**

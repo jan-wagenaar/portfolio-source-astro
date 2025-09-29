@@ -58,8 +58,9 @@ const posts = defineCollection({
     SEO: z.object({
       metaTitle: z.string().max(60).optional(),
       metaDescription: z.string().max(160).optional(),
-      keywords: z.string()
+      keywords: z.string(),
     }),
+    cover: z.string().optional(),
   }),
 });
 

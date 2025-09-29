@@ -7,6 +7,7 @@ SEO:
   metaTitle: "Postal Services code challenge #1 - Getting started"
   metaDescription: "In the coming weeks we will build a series of microservices for a postal company."
   keywords: "code challenge, micro services, learn, user stories, development, postal company, backend, senior developer, advanced challenge"
+cover: "img/cover_Postal_Services_Code_challenge_cover_d28fb9689f.png"
 ---
 
 **You've got to challenge yourself once in a while. In this series, we'll build a number of microservices and show how it pushes the boundaries of what can be accomplished with low code platforms. This challenge will provide a valuable opportunity for senior developers to test their skills and gain a deeper understanding of the potential of low code development. So, without further ado, let's dive into it!**

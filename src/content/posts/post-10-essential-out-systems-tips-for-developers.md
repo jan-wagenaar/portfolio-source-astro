@@ -7,6 +7,7 @@ SEO:
   metaTitle: "10 Essential OutSystems Tips for Developers"
   metaDescription: "From preventing duplicate data to leveraging server-side dropdowns, these tips will take your OutSystems development to the next level."
   keywords: "OutSystems development tips, OutSystems best practices, preventing duplicate data in OutSystems, OutSystems data modeling tips, enhancing code legibility in OutSystems, OutSystems architecture optimization, OutSystems productivity shortcuts, performance optimization in OutSystems, server-side dropdowns in OutSystems, customizing forms in\nOutSystems, OutSystems developer tools, consistent static entity identifiers in OutSystems"
+cover: "img/cover_top_10_tips_outsystems_cover_34409284b3.png"
 ---
 
 **I love how Outsystems helps me to develop apps quickly. However, along my journey, I\'ve discovered a handful of tips and tricks that have made my life as a developer more enjoyable. Over the past two years, I\'ve been gathering these \"lightbulb moments\" and learning experiences, and now, I\'m thrilled to share them with you. If you had a similar moment, don't hesitate to share it at [my LinkedIn](https://www.linkedin.com/in/jan-wagenaar/)!**
