@@ -1,6 +1,7 @@
 ---
 slug: "to-do-rn"
 name: "To do (React Native)"
+type: web-development
 demoURL: "https://snack.expo.dev/@janwag/github.com-jan-wagenaar-todo-reactnative"
 featuredImage: "img/cover_logo_843d9d31b8.png"
 workphotos:

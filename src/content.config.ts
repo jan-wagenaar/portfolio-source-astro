@@ -39,13 +39,17 @@ const education = defineCollection({
 
 const work = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/work" }),
-  schema: z.object({
-    slug: z.string(),
-    name: z.string(),
-    demoURL: z.string().optional(),
-    createdAt: z.string().datetime(),
-    updatedAt: z.string().datetime(),
-  }),
+  schema: ({ image }) =>
+    z.object({
+      slug: z.string(),
+      name: z.string(),
+      type: z.enum(["low-code", "web-development"]),
+      demoURL: z.string().optional(),
+      featuredImage: image().optional(),
+      workphotos: z.array(image()).optional(),
+      createdAt: z.string().datetime(),
+      updatedAt: z.string().datetime(),
+    }),
 });
 
 const posts = defineCollection({
@@ -54,14 +58,14 @@ const posts = defineCollection({
     z.object({
       slug: z.string(),
       title: z.string(),
-      createdAt: z.string().datetime(),
-      updatedAt: z.string().datetime(),
+      cover: image().optional(),
       SEO: z.object({
         metaTitle: z.string().max(60).optional(),
         metaDescription: z.string().max(160).optional(),
         keywords: z.string(),
       }),
-      cover: image().optional(),
+      createdAt: z.string().datetime(),
+      updatedAt: z.string().datetime(),
     }),
 });
 

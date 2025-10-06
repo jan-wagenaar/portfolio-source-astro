@@ -1,6 +1,7 @@
 ---
 slug: "sunny-side"
 name: "Sunny side"
+type: web-development
 demoURL: "/work-content/sunny-side/index.html"
 featuredImage: "img/cover_work_sunnyside_thumb2_jpeg_7780b8b1fa.jpg"
 workphotos:

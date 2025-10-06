@@ -1,6 +1,7 @@
 ---
 slug: "life-expectancy-map"
 name: "Life Expectancy Map"
+type: low-code
 demoURL: "https://jwagenaar.outsystemscloud.com/LifeExpectancyMap/LifeExpectancyMap"
 featuredImage: "img/cover_work_lifeexpectancymap_1_f543e1d805.png"
 workphotos:

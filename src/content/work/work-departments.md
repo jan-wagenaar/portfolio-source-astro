@@ -1,6 +1,7 @@
 ---
 slug: "departments"
 name: "Departments"
+type: low-code
 demoURL: "https://jwagenaar.outsystemscloud.com/Departments/"
 featuredImage: "img/cover_work_os_departments_thumb1_af13e623ae.png"
 workphotos:
