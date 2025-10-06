@@ -40,6 +40,10 @@
   --color-action-primary-900: var(--color-dark-action-primary-900);
 }
 
+html {
+  height: 100%;
+}
+
 /* Typography */
 
 h1 {

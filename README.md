@@ -65,3 +65,4 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
     - add slider
     - migrate images from work posts
 - add mobile menu
+- align colours with old site

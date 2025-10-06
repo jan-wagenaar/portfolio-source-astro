@@ -1,6 +1,7 @@
 ---
 slug: "user-dashboard"
 name: "User dashboard"
+type: web-development
 demoURL: "/work-content/react-userdashboard/index.html"
 featuredImage: "img/cover_work_react_userdashboard_thumb1_6a9ed3bac3.png"
 workphotos:

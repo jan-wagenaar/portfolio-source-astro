@@ -1,13 +1,40 @@
 ---
+import { getCollection } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
+
+const workItems = await getCollection("work");
+const sortedWork = workItems.sort(
+  (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
+);
 ---
 
 <Layout title="Projects" description="TODO">
-  <Row>
+  <Row fullHeight>
     <RowItem>
       <h1>Projects</h1>
+      <ul>
+        {
+          sortedWork.map((item) => (
+            <li class="mb-4">
+              <a
+                class="mb-4 flex items-center gap-4"
+                href={`/projects/${item.data.slug}`}
+              >
+                {item.data.featuredImage && (
+                  <img
+                    src={item.data.featuredImage.src}
+                    alt={item.data.name}
+                    class="h-24 w-48 object-cover"
+                  />
+                )}
+                {item.data.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
     </RowItem>
   </Row>
 </Layout>

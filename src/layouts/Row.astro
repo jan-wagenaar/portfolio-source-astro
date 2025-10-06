@@ -1,7 +1,8 @@
 ---
-const { reversed, extendedClass } = Astro.props;
+const { fullHeight, reversed, extendedClass } = Astro.props;
 
 interface Props {
+  fullHeight?: boolean;
   reversed?: boolean;
   extendedClass?: string;
 }
@@ -10,6 +11,7 @@ interface Props {
 <section
   class:list={[
     "flex justify-center bg-neutral-100 md:flex-row dark:bg-neutral-800",
+    fullHeight && "flex-1",
     reversed ? "flex-col-reverse" : "flex-col",
     extendedClass,
   ]}

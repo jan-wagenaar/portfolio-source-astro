@@ -1,6 +1,7 @@
 ---
 slug: "handlebars-list"
 name: "Handlebars List"
+type: web-development
 demoURL: "/work-content/handlebar-list/index.html"
 featuredImage: "img/cover_work_handlebars_list_thumb_a8de07e412.png"
 workphotos:

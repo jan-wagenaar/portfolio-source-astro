@@ -1,6 +1,7 @@
 ---
 slug: "cut-the-wire"
 name: "Cut the Wire"
+type: web-development
 demoURL: "/work-content/cutwire/index.html"
 featuredImage: "img/cover_work_cutwire_thumb_small_b85e974038.png"
 workphotos:
