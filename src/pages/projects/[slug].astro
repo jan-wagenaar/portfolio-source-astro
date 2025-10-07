@@ -5,17 +5,17 @@ import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import Link from "@components/interaction/Link.astro";
 import Tag from "@components/content/Tag.astro";
-import getWorkTypeLabel from "@lib/work/getWorkTypeLabel";
+import PROJECT_CATEGORIES from "@app-types/work";
 
 export async function getStaticPaths() {
   const work = await getCollection("work");
   return work.map((item) => ({
     params: { slug: item.data.slug },
-    props: { item },
+    props: { item, projectCategory: PROJECT_CATEGORIES[item.data.type].label },
   }));
 }
 
-const { item } = Astro.props;
+const { item, projectCategory } = Astro.props;
 const { Content } = await render(item);
 ---
 
@@ -39,7 +39,7 @@ const { Content } = await render(item);
     <RowItem>
       <div class="mb-8 flex flex-col items-start gap-4">
         <h1>{item.data.name}</h1>
-        <Tag>{getWorkTypeLabel(item.data.type)}</Tag>
+        <Tag>{projectCategory}</Tag>
       </div>
       <Content />
 
