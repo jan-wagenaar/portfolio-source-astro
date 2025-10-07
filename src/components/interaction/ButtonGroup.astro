@@ -1,0 +1,25 @@
+---
+interface Props {
+  options: { value: string; label: string }[];
+}
+
+const { options } = Astro.props;
+---
+
+<fieldset class="flex flex-row" role="group">
+  {
+    options.map(({ value, label }, index) => (
+      <label class="group font-sm has-default-checked:bg-neutral-600 min-w-8 cursor-pointer bg-neutral-800 px-8 py-4 font-bold has-checked:bg-neutral-600">
+        <input
+          type="radio"
+          id={`radio_${value}`}
+          name="radio-group"
+          class="sr-only"
+          value={value}
+          checked={index === 0}
+        />
+        {label}
+      </label>
+    ))
+  }
+</fieldset>

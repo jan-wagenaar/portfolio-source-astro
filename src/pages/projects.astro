@@ -3,17 +3,28 @@ import { getCollection } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
+import ButtonGroup from "@components/interaction/ButtonGroup.astro";
+import PROJECT_CATEGORIES from "@app-types/work";
 
 const workItems = await getCollection("work");
 const sortedWork = workItems.sort(
   (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
 );
+
+const allCategories = [
+  { value: "all", label: "All" },
+  ...Object.entries(PROJECT_CATEGORIES).map(([key, { label }]) => ({
+    value: key,
+    label,
+  })),
+];
 ---
 
 <Layout title="Projects" description="TODO">
   <Row fullHeight>
-    <RowItem>
+    <RowItem inlineCenter>
       <h1>Projects</h1>
+      <ButtonGroup options={allCategories} />
       <ul>
         {
           sortedWork.map((item) => (
