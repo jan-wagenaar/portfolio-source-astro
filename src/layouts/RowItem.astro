@@ -1,9 +1,10 @@
 ---
-const { bgColor, height, inlineCenter, extendedClass } = Astro.props;
+const { bgColor, height, gap, inlineCenter, extendedClass } = Astro.props;
 
 interface Props {
   bgColor?: string;
   height?: string;
+  gap?: number;
   inlineCenter?: boolean;
   extendedClass?: string;
 }
@@ -11,7 +12,7 @@ interface Props {
 
 <div
   class:list={[
-    "relative box-border flex flex-1 items-center justify-center px-4 py-12 md:px-8 md:py-18",
+    "relative box-border flex flex-1 px-4 py-12 md:px-8 md:py-18",
     bgColor,
     height,
     extendedClass,
@@ -19,8 +20,9 @@ interface Props {
 >
   <div
     class:list={[
-      "flex min-h-8 max-w-[45ch] flex-col gap-2 text-start [&_p]:pb-6 [&_svg_+_h1,h2,h3,h4,h5]:pt-4",
+      "flex min-h-8 flex-col gap-2 text-start",
       inlineCenter ? "items-center" : "items-start",
+      gap ? `gap-${gap}` : "gap-2",
     ]}
   >
     <slot />

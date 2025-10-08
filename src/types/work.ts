@@ -1,6 +1,6 @@
 const PROJECT_CATEGORIES = {
-  "low-code": { label: "Low Code" },
   "web-development": { label: "Web Development" },
+  "low-code": { label: "Low Code" },
 } as const;
 
 export type ProjectCategory = keyof typeof PROJECT_CATEGORIES;

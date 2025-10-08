@@ -22,25 +22,30 @@ const allCategories = [
 
 <Layout title="Projects" description="TODO">
   <Row fullHeight>
-    <RowItem inlineCenter>
+    <RowItem inlineCenter gap={8} extendedClass="max-w-6xl">
       <h1>Projects</h1>
       <ButtonGroup options={allCategories} />
-      <ul>
+      <ul
+        id="project-gallery"
+        class="grid grid-cols-1 place-items-center gap-4 md:grid-cols-3 lg:grid-cols-4"
+      >
         {
           sortedWork.map((item) => (
-            <li class="mb-4">
+            <li class="max-w-md" data-type={item.data.type}>
               <a
-                class="mb-4 flex items-center gap-4"
+                class="mb-4 flex flex-col"
                 href={`/projects/${item.data.slug}`}
               >
                 {item.data.featuredImage && (
                   <img
                     src={item.data.featuredImage.src}
                     alt={item.data.name}
-                    class="h-24 w-48 object-cover"
+                    class="aspect-square object-cover"
                   />
                 )}
-                {item.data.name}
+                <div class="bg-neutral-700 px-4 py-2 font-bold">
+                  {item.data.name}
+                </div>
               </a>
             </li>
           ))
@@ -49,3 +54,36 @@ const allCategories = [
     </RowItem>
   </Row>
 </Layout>
+
+<style>
+  [data-filter="web-development"] [data-type="low-code"] {
+    display: none;
+  }
+
+  [data-filter="low-code"] [data-type="web-development"] {
+    display: none;
+  }
+</style>
+
+<script>
+  const radioGroupItems = document.querySelectorAll(
+    'input[name="button-group"]',
+  ) as NodeListOf<HTMLInputElement>;
+  const gallery = document.querySelector("#project-gallery");
+  console.log(radioGroupItems);
+  console.log(gallery);
+
+  radioGroupItems.forEach((item) => {
+    item.addEventListener("change", (event) => {
+      console.log(event);
+      const target = event.target as HTMLInputElement;
+      if (gallery) {
+        if (target.value === "all") {
+          gallery.removeAttribute("data-filter");
+        } else {
+          gallery.setAttribute("data-filter", target.value);
+        }
+      }
+    });
+  });
+</script>

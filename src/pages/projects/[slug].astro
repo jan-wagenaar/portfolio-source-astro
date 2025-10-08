@@ -2,7 +2,7 @@
 import { getCollection, render } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 import Link from "@components/interaction/Link.astro";
 import Tag from "@components/content/Tag.astro";
 import PROJECT_CATEGORIES from "@app-types/work";
@@ -21,7 +21,7 @@ const { Content } = await render(item);
 
 <Layout title="Blog" description="TODO">
   <Row fullHeight>
-    <RowItem>
+    <ConstrainedContentItem>
       {
         item.data.workphotos && item.data.workphotos.length > 0 && (
           <div class="mb-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -35,8 +35,8 @@ const { Content } = await render(item);
           </div>
         )
       }
-    </RowItem>
-    <RowItem>
+    </ConstrainedContentItem>
+    <ConstrainedContentItem>
       <div class="mb-8 flex flex-col items-start gap-4">
         <h1>{item.data.name}</h1>
         <Tag>{projectCategory}</Tag>
@@ -50,6 +50,6 @@ const { Content } = await render(item);
           </Link>
         )
       }
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 </Layout>

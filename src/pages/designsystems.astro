@@ -4,7 +4,7 @@ import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import IllustrationHero from "@assets/illustrations/index-welcome.svg";
 import IllustrationProfile from "@assets/illustrations/index-profile.svg";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 ---
 
 <Layout
@@ -12,7 +12,7 @@ import RowItem from "@layouts/RowItem.astro";
   description="Explore my design systems and how they enhance user experience."
 >
   <Row>
-    <RowItem>
+    <ConstrainedContentItem>
       <h1 class="text-center">Design Systems</h1>
 
       <IllustrationHero class="illustration-xl" />
@@ -52,6 +52,6 @@ import RowItem from "@layouts/RowItem.astro";
           </tr>
         </tbody>
       </table>
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 </Layout>

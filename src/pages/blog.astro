@@ -3,7 +3,7 @@ import { Picture } from "astro:assets";
 import { getCollection } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 
 const posts = await getCollection("posts");
 const sortedPosts = posts.sort(
@@ -13,7 +13,7 @@ const sortedPosts = posts.sort(
 
 <Layout title="Blog" description="TODO">
   <Row>
-    <RowItem>
+    <ConstrainedContentItem>
       <h1>Blog</h1>
       <ul>
         {
@@ -39,6 +39,6 @@ const sortedPosts = posts.sort(
           ))
         }
       </ul>
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 </Layout>
