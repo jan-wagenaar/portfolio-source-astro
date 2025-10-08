@@ -2,7 +2,7 @@
 import Link from "@components/interaction/Link.astro";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 
 import ContactPhone from "@components/screens/contact/ContactPhone.astro";
 import ContactEmail from "@components/screens/contact/ContactEmail.astro";
@@ -12,31 +12,31 @@ import IllustrationContact from "../assets/illustrations/contact-coffee.svg";
 
 <Layout title="Contact" description="TODO">
   <Row reversed extendedClass="md:h-100">
-    <RowItem
+    <ConstrainedContentItem
       bgColor="bg-action-primary"
       extendedClass="transition-padding duration-200 hover:pr-18 md:after:content-['o'] after:absolute after:top-[43%] after:right-3 after:text-4xl after:font-bold after:z-3 "
     >
       <ContactPhone />
-    </RowItem>
-    <RowItem
+    </ConstrainedContentItem>
+    <ConstrainedContentItem
       extendedClass="transition-padding duration-200 hover:pl-18 md:before:content-['r'] before:absolute before:top-[43%] before:left-3 before:text-4xl before:font-bold before:z-3 "
     >
       <ContactEmail />
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 
   <Row reversed>
-    <RowItem>
+    <ConstrainedContentItem>
       <h2>Let's get a cup of coffee</h2>
       <p>
         If you want to get to know me better before contacting, please click
         below.
       </p>
       <Link href="/about">About me</Link>
-    </RowItem>
-    <RowItem>
+    </ConstrainedContentItem>
+    <ConstrainedContentItem>
       <IllustrationContact class="illustration-xxl" />
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 </Layout>
 

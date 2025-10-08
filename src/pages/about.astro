@@ -3,7 +3,7 @@ import Link from "@components/interaction/Link.astro";
 import Layout from "@layouts/Layout.astro";
 import Hero from "@layouts/Hero.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 import { Picture } from "astro:assets";
 import Container from "@layouts/Container.astro";
 
@@ -22,13 +22,13 @@ import EducationList from "@components/screens/about/EducationList.astro";
 
 <Layout title="About" description="TODO">
   <Hero>
-    <RowItem>
+    <ConstrainedContentItem>
       <h1>Hi, I'm Jan</h1>
       <p>Creative Low Code developer from Haarlem.</p>
       <Link href="https://www.linkedin.com/in/jan-wagenaar/"
         >Connect on LinkedIn</Link
       >
-    </RowItem>
+    </ConstrainedContentItem>
     <div class="flex flex-1 items-center justify-center overflow-hidden">
       <Picture
         src={ProfilePicture}
@@ -39,49 +39,49 @@ import EducationList from "@components/screens/about/EducationList.astro";
     </div>
   </Hero>
   <Row>
-    <RowItem inlineCenter>
+    <ConstrainedContentItem inlineCenter>
       <HighlightPlayful class="illustration-xxs" />
       <h2>Playful at heart</h2>
       <p class="text-center">Experimenting generates new insights.</p>
-    </RowItem>
-    <RowItem inlineCenter>
+    </ConstrainedContentItem>
+    <ConstrainedContentItem inlineCenter>
       <HighlightCritical class="illustration-xxs" />
       <h2>Critical thinker</h2>
       <p class="text-center">Keep reinventing by analyzing yourselves.</p>
-    </RowItem>
-    <RowItem inlineCenter>
+    </ConstrainedContentItem>
+    <ConstrainedContentItem inlineCenter>
       <HighlightLearning class="illustration-xxs" />
       <h2>Learning by doing</h2>
       <p class="text-center">Keep reinventing by analyzing yourselves.</p>
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
   <Container>
     <Row>
-      <RowItem>
+      <ConstrainedContentItem>
         <h3>Skills</h3>
         <SkillsList />
-      </RowItem>
-      <RowItem>
+      </ConstrainedContentItem>
+      <ConstrainedContentItem>
         <AboutSkills class="illustration-xxl" />
-      </RowItem>
+      </ConstrainedContentItem>
     </Row>
     <Row reversed>
-      <RowItem>
+      <ConstrainedContentItem>
         <AboutExperience class="illustration-xxl" />
-      </RowItem>
-      <RowItem extendedClass="*:min-w-[45ch]">
+      </ConstrainedContentItem>
+      <ConstrainedContentItem extendedClass="*:min-w-[45ch]">
         <h3>Experience</h3>
         <ExperienceList />
-      </RowItem>
+      </ConstrainedContentItem>
     </Row>
     <Row>
-      <RowItem>
+      <ConstrainedContentItem>
         <h3>Education</h3>
         <EducationList />
-      </RowItem>
-      <RowItem>
+      </ConstrainedContentItem>
+      <ConstrainedContentItem>
         <AboutEducation class="illustration-xxl" />
-      </RowItem>
+      </ConstrainedContentItem>
     </Row>
   </Container>
 </Layout>

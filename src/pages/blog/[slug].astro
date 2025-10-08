@@ -2,7 +2,7 @@
 import { getCollection, render } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
@@ -18,9 +18,9 @@ const { Content } = await render(post);
 
 <Layout title="Blog" description="TODO">
   <Row>
-    <RowItem>
+    <ConstrainedContentItem>
       <h1>{post.data.title}</h1>
       <Content />
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
 </Layout>

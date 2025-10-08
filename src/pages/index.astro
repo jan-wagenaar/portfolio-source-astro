@@ -2,7 +2,7 @@
 import Layout from "@layouts/Layout.astro";
 import Hero from "@layouts/Hero.astro";
 import Row from "@layouts/Row.astro";
-import RowItem from "@layouts/RowItem.astro";
+import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 import IllustrationHero from "@assets/illustrations/index-welcome.svg";
 import IllustrationProfile from "@assets/illustrations/index-profile.svg";
 import IllustrationHire from "@assets/illustrations/index-hire.svg";
@@ -13,50 +13,50 @@ import Container from "@layouts/Container.astro";
 
 <Layout title="Home" description="Welcome to my portfolio!">
   <Hero reversed>
-    <RowItem>
+    <ConstrainedContentItem>
       <h1>I like building</h1>
       <p>OutSystems applications to be specific.</p>
       <Link href="/projects">Checkout my projects</Link>
-    </RowItem>
-    <RowItem bgColor="bg-action-primary">
+    </ConstrainedContentItem>
+    <ConstrainedContentItem bgColor="bg-action-primary">
       <IllustrationHero class="illustration-xl" />
-    </RowItem>
+    </ConstrainedContentItem>
   </Hero>
   <Row>
-    <RowItem inlineCenter>
+    <ConstrainedContentItem inlineCenter>
       <IllustrationProfile class="illustration-xs" />
       <h2 class="pb-6 text-center">
         Creative Low Code developer from Haarlem, the Netherlands.
       </h2>
       <Link href="/about">Get to know me</Link>
-    </RowItem>
+    </ConstrainedContentItem>
   </Row>
   <Container>
     <Row>
-      <RowItem>
+      <ConstrainedContentItem>
         <h2>Open for an opportunity</h2>
         <p>
           Want to lift your company's app to a new level? I'm offering a fresh
           mind with a focus on usability, continuity and design.
         </p>
         <Link href="/contact">Let's talk</Link>
-      </RowItem>
-      <RowItem>
+      </ConstrainedContentItem>
+      <ConstrainedContentItem>
         <IllustrationHire class="illustration-xxl" />
-      </RowItem>
+      </ConstrainedContentItem>
     </Row>
     <Row reversed>
-      <RowItem>
+      <ConstrainedContentItem>
         <IllustrationDevelop class="illustration-xxl" />
-      </RowItem>
-      <RowItem>
+      </ConstrainedContentItem>
+      <ConstrainedContentItem>
         <h2>Develop faster</h2>
         <p>
           Low Code allows to speed up your development cycles. Put less effort
           in re-inventing the wheel and more in functionality that really
           matters.
         </p>
-      </RowItem>
+      </ConstrainedContentItem>
     </Row>
   </Container>
 </Layout>
