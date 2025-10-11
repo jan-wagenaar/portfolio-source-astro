@@ -39,4 +39,3 @@ Another option that may be useful is feature toggles or site properties to switc
 ![Feature toggle.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1702504496/Feature_toggle_c0667fd84c.png)
 
 Some hope remains for ODC. Since ODC runs on Kubernetes, the technical limitation of frontend servers would be lifted. At least for the logic part it should be possible to run a new container with a different application version. Let's hope Outsystems will listen and allow for a more flexible versioning system!
-

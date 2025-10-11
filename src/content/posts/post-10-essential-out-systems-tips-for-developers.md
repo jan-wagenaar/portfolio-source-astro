@@ -59,4 +59,3 @@ Static entities are great for enumerations, but it\'s important to remember that
 ![top-10-tips-outsystems-no-autonumber.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1686164983/top_10_tips_outsystems_no_autonumber_05d680569c.png)
 
 Remember to share your own insights and experiences by [connecting with me on LinkedIn](https://www.linkedin.com/in/jan-wagenaar/). Together, let\'s push the boundaries of OutSystems development!
-

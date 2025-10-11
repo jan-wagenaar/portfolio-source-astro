@@ -51,18 +51,17 @@ All commands are run from the root of the project, from a terminal:
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
 
-
-
 ## TODO
+
 - blog
-    - add blog components
-        - blog layouts
-        - code
-        - images?
-    - extract images from external cdn
-    - fix headings of blog posts
+  - add blog components
+    - blog layouts
+    - code
+    - images?
+  - extract images from external cdn
+  - fix headings of blog posts
 - work
-    - add slider
-    - migrate images from work posts
+  - add slider
+  - migrate images from work posts
 - add mobile menu
 - align colours with old site
