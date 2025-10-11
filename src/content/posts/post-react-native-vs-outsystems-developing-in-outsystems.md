@@ -39,22 +39,21 @@ present you with the following options:
 
 ![Outsystems 3 - add aggregate.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1678827784/Outsystems_3_add_aggregate_060041740f.png)
 
-Click *Fetch data from Local Storage*. That will create an aggregate on your screen. Click *Add Source* and select *Event*.
+Click _Fetch data from Local Storage_. That will create an aggregate on your screen. Click _Add Source_ and select _Event_.
 
 ![Outsystems 4 - Select event.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1679227314/Outsystems_4_Select_event_cc866ab96e.png)
 
-
-Click on the *Widget Tree* tab to view your screen elements in a tree view. Find the *CountDownHeader* web block. When you click on this web block, it's details are shown in the right-down corner. Click on the DateTime input parameter and change its value to `GetEventById.List.Current.Event.DateTime`.
+Click on the _Widget Tree_ tab to view your screen elements in a tree view. Find the _CountDownHeader_ web block. When you click on this web block, it's details are shown in the right-down corner. Click on the DateTime input parameter and change its value to `GetEventById.List.Current.Event.DateTime`.
 
 ![Outsystems 5 - change input.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1678827870/Outsystems_5_change_input_cf66df8602.png)
 
-That will pass down the retrieved data to the *CountDownHeader* web block. Further on in this tutorial, we will implement a pretty format function to display a more friendly date time format.
+That will pass down the retrieved data to the _CountDownHeader_ web block. Further on in this tutorial, we will implement a pretty format function to display a more friendly date time format.
 
 ## Handling user input using forms
 
-In order to create new count down records, I've created the *EventEdit* screen. This screen contains a form to edit and create count down records. We will implement a date picker in this form.
+In order to create new count down records, I've created the _EventEdit_ screen. This screen contains a form to edit and create count down records. We will implement a date picker in this form.
 
-In the Widgets list on the right, search for *date*. Drag and drop this date picker widget in the *Ctn_InputDatePicker* container.
+In the Widgets list on the right, search for _date_. Drag and drop this date picker widget in the _Ctn_InputDatePicker_ container.
 
 ![Outsystems 6 - Datepicker.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1679227494/Outsystems_6_Datepicker_125aca631d.png)
 
@@ -62,7 +61,7 @@ The date picker pattern requires a date variable and a Selected event handler. G
 
 ![Outsystems 7 - date picker variable.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1678827919/Outsystems_7_date_picker_variable_f07c89882c.png)
 
-Now we need to implement an event handler to update a selected date. Click *New Client Action*.
+Now we need to implement an event handler to update a selected date. Click _New Client Action_.
 
 ![Outsystems 8 - add event handler.png](https://res.cloudinary.com/dqwogyxqp/image/upload/v1678827920/Outsystems_8_add_event_handler_c25d6fd1ea.png)
 
@@ -78,7 +77,7 @@ Outsystems provides built-in database actions. You can use these to manipulate d
 
 ## Implementing a new library
 
-Outsystems provides multiple ways to extend your logic beyond your platform. The easiest way is by downloading a plugin from the Forge. Click the Forge tab and search for *Date pretty format*. Download the *DateTime_PrettyFormat* plugin. In your Count down app, open *Manage references*. Search for the 'DateTime_PrettyFormat'  module and select the action with the same name. Now you've referenced it, you can use it in your logic and screens. Go to the *CountDownSimple* web block and drag an Expression in the False branch of IsExpired. In the expression editor, type the following expression `DateTime_PrettyFormat(DateTime)`.
+Outsystems provides multiple ways to extend your logic beyond your platform. The easiest way is by downloading a plugin from the Forge. Click the Forge tab and search for _Date pretty format_. Download the _DateTime_PrettyFormat_ plugin. In your Count down app, open _Manage references_. Search for the 'DateTime_PrettyFormat' module and select the action with the same name. Now you've referenced it, you can use it in your logic and screens. Go to the _CountDownSimple_ web block and drag an Expression in the False branch of IsExpired. In the expression editor, type the following expression `DateTime_PrettyFormat(DateTime)`.
 
 ## Testing the app
 

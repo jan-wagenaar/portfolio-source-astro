@@ -30,11 +30,12 @@ import EducationList from "@components/screens/about/EducationList.astro";
       >
     </ConstrainedContentItem>
     <div class="flex flex-1 items-center justify-center overflow-hidden">
+      <!-- TODO: Fix cover fix on tablet -->
       <Picture
         src={ProfilePicture}
         alt="Profile picture"
         layout="full-width"
-        class="objec-cover h-full w-full"
+        class="h-full w-full object-cover"
       />
     </div>
   </Hero>

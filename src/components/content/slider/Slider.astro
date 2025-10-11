@@ -1,0 +1,31 @@
+<div class="relative w-full max-w-2xl">
+  <swiper-container
+    pagination="true"
+    pagination-type="fraction"
+    navigation="true"
+    keyboard="true"
+    init="false"
+  >
+    <slot />
+  </swiper-container>
+</div>
+
+<script>
+  import { register } from "swiper/element/bundle";
+  import sliderStyles from "./slider-styles.ts";
+  // import cssURL from "./slider.css?url";
+  // register Swiper custom elements
+  register();
+
+  const swiperEl = document.querySelector("swiper-container");
+  // Read the CSS path from the data attribute
+
+  const params = {
+    injectStyles: [sliderStyles],
+  };
+  if (swiperEl) {
+    Object.assign(swiperEl, params);
+
+    swiperEl.initialize();
+  }
+</script>

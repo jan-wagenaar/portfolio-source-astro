@@ -22,12 +22,12 @@ The list of warehouses (and their attributes) is included in the starter pack un
 
 **Criteria**
 
--   Able to search and view warehouses
--   Able to save warehouse details
--   Able to enter package capacity
+- Able to search and view warehouses
+- Able to save warehouse details
+- Able to enter package capacity
 
 #### Resources that might help you
 
--   [Follow Building Web Forms training](https://learn.outsystems.com/training/journeys/building-web-forms-636)
--   [Learn how to implement a (free) map](https://www.outsystems.com/forge/component-documentation/6907/leafletjs-reactive/0)
--   [Role based governance in Outsystems](https://success.outsystems.com/documentation/11/developing_an_application/secure_the_application/user_roles/)
+- [Follow Building Web Forms training](https://learn.outsystems.com/training/journeys/building-web-forms-636)
+- [Learn how to implement a (free) map](https://www.outsystems.com/forge/component-documentation/6907/leafletjs-reactive/0)
+- [Role based governance in Outsystems](https://success.outsystems.com/documentation/11/developing_an_application/secure_the_application/user_roles/)
