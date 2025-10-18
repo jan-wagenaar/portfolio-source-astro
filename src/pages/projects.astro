@@ -33,17 +33,17 @@ const allCategories = [
           sortedWork.map((item) => (
             <li class="max-w-md" data-type={item.data.type}>
               <a
-                class="mb-4 flex flex-col"
+                class="group relative mb-4 flex flex-col transition-all duration-150 ease-in-out"
                 href={`/projects/${item.data.slug}`}
               >
                 {item.data.featuredImage && (
                   <img
                     src={item.data.featuredImage.src}
                     alt={item.data.name}
-                    class="aspect-square object-cover"
+                    class="z-0 aspect-square object-cover transition-all duration-150 ease-in-out group-hover:brightness-50 group-focus:brightness-50"
                   />
                 )}
-                <div class="bg-neutral-700 px-4 py-2 font-bold">
+                <div class="absolute bottom-0 z-10 w-full bg-neutral-200 px-4 py-2 font-bold dark:bg-neutral-700">
                   {item.data.name}
                 </div>
               </a>

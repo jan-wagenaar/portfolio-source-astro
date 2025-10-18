@@ -11,8 +11,8 @@ const currentPath = Astro.url.pathname;
   <a
     href={href}
     class="relative z-0 inline-block font-bold uppercase"
-    aria-current={(href === "/" && currentPath === "/") ||
-    currentPath.startsWith(href)
+    aria-current={currentPath === href ||
+    (href !== "/" && currentPath.startsWith(href))
       ? "page"
       : "false"}
   >

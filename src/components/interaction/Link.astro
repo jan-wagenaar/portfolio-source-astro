@@ -1,16 +1,43 @@
 ---
-const { href, inNewTab } = Astro.props;
+import type { HTMLAttributes } from "astro/types";
+import BaseLink from "./BaseLink.astro";
 
-interface Props {
+interface Props extends HTMLAttributes<"a"> {
   href: string;
   inNewTab?: boolean;
 }
+
+const { href, inNewTab, ...props } = Astro.props;
 ---
 
-<a
+<BaseLink
   {href}
-  target={inNewTab ? "_blank" : ""}
-  class="inline-flex bg-neutral-900 px-6 py-4 font-bold text-neutral-50 transition-colors duration-300 hover:underline hover:decoration-1 dark:bg-neutral-50 dark:text-neutral-900"
+  {inNewTab}
+  {...props}
+  class="relative z-0 inline-flex cursor-pointer items-center gap-2 overflow-visible font-semibold transition-[background-size] delay-100 duration-150 ease-in-out"
 >
   <slot />
-</a>
+</BaseLink>
+
+<style>
+  a {
+    background-image: linear-gradient(
+      var(--color-action-primary-700),
+      var(--color-action-primary-700)
+    );
+    background-position: 0% 120%;
+    background-repeat: no-repeat;
+    background-size: 100% 0.4rem;
+  }
+
+  a:hover,
+  a:focus,
+  a:active {
+    background-size: 100% 0.6rem;
+  }
+
+  /* Ensure anchor inside a strong inherits the strong weight */
+  strong a {
+    font-weight: inherit;
+  }
+</style>
