@@ -3,7 +3,6 @@ import { getCollection, render } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
-import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 import ButtonLink from "@components/interaction/ButtonLink.astro";
 import Tag from "@components/content/Tag.astro";
 import PROJECT_CATEGORIES from "@app-types/work";
@@ -27,8 +26,7 @@ const { Content } = await render(item);
 
 <Layout title="Blog" description="TODO">
   <Row fullHeight>
-    <!-- TODO: fix centering -->
-    <RowItem extendedClass="justify-center items-center">
+    <RowItem inlineCenter blockCenter>
       {
         item.data.workphotos && item.data.workphotos.length > 0 && (
           <Slider>
@@ -43,7 +41,7 @@ const { Content } = await render(item);
     </RowItem>
 
     <!-- TODO: fix shrinking unequal -->
-    <ConstrainedContentItem>
+    <RowItem blockCenter>
       <div class="mb-8 flex flex-col items-start gap-4">
         <Link href="/projects">
           <Icon name="fa7-solid:chevron-left" /> Back to projects</Link
@@ -51,15 +49,23 @@ const { Content } = await render(item);
         <h1>{item.data.name}</h1>
         <Tag>{projectCategory}</Tag>
       </div>
-      <Content />
+      <div class="prose dark:prose-invert prose-p:pb-0 prose-a:no-underline">
+        <Content
+          components={{
+            a: Link,
+          }}
+        />
+      </div>
 
       {
         item.data.demoURL && (
-          <ButtonLink href={item.data.demoURL} inNewTab>
-            View Demo
-          </ButtonLink>
+          <div class="flex items-start">
+            <ButtonLink href={item.data.demoURL} inNewTab>
+              View Demo
+            </ButtonLink>
+          </div>
         )
       }
-    </ConstrainedContentItem>
+    </RowItem>
   </Row>
 </Layout>

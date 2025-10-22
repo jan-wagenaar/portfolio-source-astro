@@ -77,7 +77,7 @@ Outsystems provides built-in database actions. You can use these to manipulate d
 
 ## Implementing a new library
 
-Outsystems provides multiple ways to extend your logic beyond your platform. The easiest way is by downloading a plugin from the Forge. Click the Forge tab and search for _Date pretty format_. Download the _DateTime_PrettyFormat_ plugin. In your Count down app, open _Manage references_. Search for the 'DateTime_PrettyFormat' module and select the action with the same name. Now you've referenced it, you can use it in your logic and screens. Go to the _CountDownSimple_ web block and drag an Expression in the False branch of IsExpired. In the expression editor, type the following expression `DateTime_PrettyFormat(DateTime)`.
+Outsystems provides multiple ways to extend your logic beyond your platform. The easiest way is by downloading a plugin from the Forge. Click the Forge tab and search for _Date pretty format_. Download the _DateTime_PrettyFormat_ plugin. In your Count down app, open _Manage references_. Search for the 'DateTime*PrettyFormat' module and select the action with the same name. Now you've referenced it, you can use it in your logic and screens. Go to the _CountDownSimple_ web block and drag an Expression in the False branch of IsExpired. In the expression editor, type the following expression `DateTime_PrettyFormat(DateTime)`.
 
 ## Testing the app
 
