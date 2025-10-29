@@ -45,7 +45,7 @@ const work = defineCollection({
       name: z.string(),
       type: z.enum(["low-code", "web-development"]),
       demoURL: z.string().optional(),
-      featuredImage: image().optional(),
+      featuredImage: image().optional().nullable(),
       workphotos: z.array(image()).optional(),
       createdAt: z.string().datetime(),
       updatedAt: z.string().datetime(),
@@ -58,7 +58,7 @@ const posts = defineCollection({
     z.object({
       slug: z.string(),
       title: z.string(),
-      cover: image().optional(),
+      cover: image().optional().nullable(),
       SEO: z.object({
         metaTitle: z.string().max(60).optional(),
         metaDescription: z.string().max(160).optional(),

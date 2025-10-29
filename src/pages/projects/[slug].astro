@@ -11,6 +11,8 @@ import SliderItem from "@components/content/slider/SliderItem.astro";
 import { Image } from "astro:assets";
 import Link from "@components/interaction/Link.astro";
 import { Icon } from "astro-icon/components";
+import customComponents from "@components/content/custom-components";
+import Prose from "@components/content/Prose.astro";
 
 export async function getStaticPaths() {
   const work = await getCollection("work");
@@ -24,7 +26,7 @@ const { item, projectCategory } = Astro.props;
 const { Content } = await render(item);
 ---
 
-<Layout title="Blog" description="TODO">
+<Layout title="Projects" description="TODO">
   <Row fullHeight>
     <RowItem inlineCenter blockCenter>
       {
@@ -41,22 +43,18 @@ const { Content } = await render(item);
     </RowItem>
 
     <!-- TODO: fix shrinking unequal -->
-    <RowItem blockCenter>
+    <RowItem blockCenter gap={8}>
       <div class="mb-8 flex flex-col items-start gap-4">
         <Link href="/projects">
           <Icon name="fa7-solid:chevron-left" /> Back to projects</Link
         >
+
         <h1>{item.data.name}</h1>
         <Tag>{projectCategory}</Tag>
       </div>
-      <div class="prose dark:prose-invert prose-p:pb-0 prose-a:no-underline">
-        <Content
-          components={{
-            a: Link,
-          }}
-        />
-      </div>
-
+      <Prose>
+        <Content components={customComponents} />
+      </Prose>
       {
         item.data.demoURL && (
           <div class="flex items-start">

@@ -2,7 +2,13 @@
 import { getCollection, render } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
-import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
+import RowItem from "@layouts/RowItem.astro";
+import customComponents from "@components/content/custom-components";
+import Prose from "@components/content/Prose.astro";
+import formatDate from "@lib/datetime/format";
+import { Image } from "astro:assets";
+import Link from "@components/interaction/Link.astro";
+import { Icon } from "astro-icon/components";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
@@ -18,9 +24,22 @@ const { Content } = await render(post);
 
 <Layout title="Blog" description="TODO">
   <Row>
-    <ConstrainedContentItem>
-      <h1>{post.data.title}</h1>
-      <Content />
-    </ConstrainedContentItem>
+    <RowItem inlineCenter>
+      <Prose>
+        <div class="sticky top-0 bg-neutral-100 p-4 dark:bg-neutral-800">
+          <Link href="/blog">
+            <Icon name="fa7-solid:chevron-left" /> Back to blog posts</Link
+          >
+        </div>
+        {
+          post.data.cover && (
+            <Image src={post.data.cover} alt={post.data.title} priority />
+          )
+        }
+        <h1>{post.data.title}</h1>
+        <p>Published at {formatDate(post.data.updatedAt)}</p>
+        <Content components={customComponents} />
+      </Prose>
+    </RowItem>
   </Row>
 </Layout>
