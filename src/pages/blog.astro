@@ -1,40 +1,60 @@
 ---
-import { Picture } from "astro:assets";
+import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import Layout from "@layouts/Layout.astro";
 import Row from "@layouts/Row.astro";
 import ConstrainedContentItem from "@layouts/ConstrainedContentItem.astro";
 
+import Link from "@components/interaction/Link.astro";
+import PostFallback from "@assets/illustrations/post-fallback.svg";
+import PostExcerpt from "@igor.dvlpr/astro-post-excerpt";
+
 const posts = await getCollection("posts");
 const sortedPosts = posts.sort(
   (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
 );
+
+console.log("test");
+console.log(PostFallback);
 ---
 
 <Layout title="Blog" description="TODO">
   <Row>
-    <ConstrainedContentItem>
+    <ConstrainedContentItem
+      maxWidth="65ch"
+      inlineCenter
+      extendedClass="overflow-hidden"
+    >
       <h1>Blog</h1>
       <ul>
         {
           sortedPosts.map((post) => (
             <li>
-              <a
-                class="mb-4 flex items-center gap-4"
-                href={`/blog/${post.data.slug}`}
-              >
-                {post.data.cover && (
-                  <Picture
-                    src={post.data.cover}
+              <div class="mb-4 flex flex-col items-center gap-4 md:flex-row">
+                <a href={`/blog/${post.data.slug}`}>
+                  <Image
+                    src={post.data.cover ?? PostFallback}
                     alt={post.data.title}
-                    layout="fixed"
-                    width={200}
-                    height={100}
-                    class="object-cover"
+                    layout="constrained"
+                    fit="cover"
+                    position="center"
+                    height={150}
+                    width={150}
                   />
-                )}
-                {post.data.title}
-              </a>
+                </a>
+
+                <div>
+                  <a href={`/blog/${post.data.slug}`}>
+                    <h2 class="text-lg">{post.data.title}</h2>
+                  </a>
+                  <p class="max-w-prose text-neutral-700 dark:text-neutral-300">
+                    {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
+                    <PostExcerpt post={post as any} words={30} addEllipsis />
+                  </p>
+
+                  <Link href={`/blog/${post.data.slug}`}>Read more</Link>
+                </div>
+              </div>
             </li>
           ))
         }

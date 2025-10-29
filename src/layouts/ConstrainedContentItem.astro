@@ -1,9 +1,16 @@
 ---
-const { bgColor, height, inlineCenter, extendedClass } = Astro.props;
+const {
+  bgColor,
+  height,
+  inlineCenter,
+  maxWidth = "45ch",
+  extendedClass,
+} = Astro.props;
 
 interface Props {
   bgColor?: string;
   height?: string;
+  maxWidth?: string;
   inlineCenter?: boolean;
   extendedClass?: string;
 }
@@ -19,8 +26,9 @@ interface Props {
 >
   <div
     class:list={[
-      "flex min-h-8 max-w-[45ch] flex-col gap-2 text-start [&_p]:pb-6 [&_svg_+_h1,h2,h3,h4,h5]:pt-4",
+      "max-w-[] flex min-h-8 flex-col gap-2 text-start [&_p]:pb-6 [&_svg_+_h1,h2,h3,h4,h5]:pt-4",
       inlineCenter ? "items-center" : "items-start",
+      `max-w-[${maxWidth}]`, // TODO: fix actual dynamic class
     ]}
   >
     <slot />
