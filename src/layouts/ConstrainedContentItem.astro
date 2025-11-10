@@ -3,14 +3,14 @@ const {
   bgColor,
   height,
   inlineCenter,
-  maxWidth = "45ch",
+  maxWidth = "md",
   extendedClass,
 } = Astro.props;
 
 interface Props {
   bgColor?: string;
   height?: string;
-  maxWidth?: string;
+  maxWidth?: "sm" | "md" | "lg";
   inlineCenter?: boolean;
   extendedClass?: string;
 }
@@ -28,7 +28,9 @@ interface Props {
     class:list={[
       "max-w-[] flex min-h-8 flex-col gap-2 text-start [&_p]:pb-6 [&_svg_+_h1,h2,h3,h4,h5]:pt-4",
       inlineCenter ? "items-center" : "items-start",
-      `max-w-[${maxWidth}]`, // TODO: fix actual dynamic class
+      maxWidth === "sm" && "max-w-[30ch]",
+      maxWidth === "md" && "max-w-[45ch]",
+      maxWidth === "lg" && "max-w-[65ch]",
     ]}
   >
     <slot />
