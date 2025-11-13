@@ -21,7 +21,7 @@ console.log(PostFallback);
 <Layout title="Blog" description="TODO">
   <Row>
     <ConstrainedContentItem
-      maxWidth="65ch"
+      maxWidth="lg"
       inlineCenter
       extendedClass="overflow-hidden"
     >
@@ -30,8 +30,8 @@ console.log(PostFallback);
         {
           sortedPosts.map((post) => (
             <li>
-              <div class="mb-4 flex flex-col items-center gap-4 md:flex-row">
-                <a href={`/blog/${post.data.slug}`}>
+              <div class="mb-4 flex flex-col items-center gap-8 md:flex-row">
+                <a href={`/blog/${post.data.slug}`} class="flex-shrink-0">
                   <Image
                     src={post.data.cover ?? PostFallback}
                     alt={post.data.title}
