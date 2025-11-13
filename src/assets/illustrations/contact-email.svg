@@ -1,15 +1,15 @@
 <svg id="Envelope" class="hoverbox__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91.62 59.91">
 <title>contact-mail</title>
 <g id="Background">
-<rect class="svg-fill-neutral-7" x="3" y="3" width="85.62" height="53.91"/>
-<path class="svg-fill-neutral-7" d="M85.62,6V53.91H6V6H85.62m6-6H0V59.91H91.62V0Z"/>
+<rect class="svg-fill-neutral-5" x="3" y="3" width="85.62" height="53.91"/>
+<path class="svg-fill-neutral-5" d="M85.62,6V53.91H6V6H85.62m6-6H0V59.91H91.62V0Z"/>
 </g>
 
 <g id="Envelop__back-lid">
-<path class="svg-fill-neutral-9" d="M6.25,0,26.69,12.25a37.17,37.17,0,0,0,38.24,0L85.37,0Z" fill="#fff"/>
+<path class="envelop__back_lid" d="M6.25,0,26.69,12.25a37.17,37.17,0,0,0,38.24,0L85.37,0Z" />
 </g>
 
-<path id="Envelop__lid" d="M0,0,23.66,14.19a43.08,43.08,0,0,0,44.29,0L91.62,0Z" class="envelop__lid svg-fill-neutral-9"/>
+<path id="Envelop__lid" d="M0,0,23.66,14.19a43.08,43.08,0,0,0,44.29,0L91.62,0Z" class="envelop__lid"/>
 <g id="Envelop-lid-2" class="envelop__inner-lid" data-name="Envelop-lid">
 <path class="svg-fill-neutral-7" d="M45.81,14.55A34.14,34.14,0,0,1,28.23,9.68L17.09,3H74.53L63.39,9.68A34.14,34.14,0,0,1,45.81,14.55Z"/>
 <path class="svg-fill-neutral-7" d="M63.7,6,61.85,7.11a31.26,31.26,0,0,1-16,4.44,31.23,31.23,0,0,1-16-4.44L27.92,6H63.7M85.37,0H6.25L26.69,12.25a37.13,37.13,0,0,0,19.12,5.3,37.13,37.13,0,0,0,19.12-5.3L85.37,0Z"/>

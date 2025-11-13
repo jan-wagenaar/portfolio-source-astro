@@ -16,11 +16,20 @@ import ContactDetail from "./ContactDetail.astro";
   }
 
   :global(.contact-link-email .envelop__lid) {
+    fill: var(--color-neutral-0);
     transition: all 150ms ease;
   }
 
   :global(.envelop__inner-lid) {
     transition: all 150ms ease;
+  }
+
+  :global(.contact-link-email .envelop__back_lid) {
+    fill: var(--color-neutral-0);
+  }
+
+  :global(.dark .contact-link-email .envelop__back_lid) {
+    fill: var(--color-neutral-7);
   }
 
   :global(.contact-link-email:hover .envelop__lid) {
