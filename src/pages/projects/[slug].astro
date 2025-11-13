@@ -31,7 +31,7 @@ const { Content } = await render(item);
     <RowItem inlineCenter blockCenter>
       {
         item.data.workphotos && item.data.workphotos.length > 0 && (
-          <Slider>
+          <Slider class="max-h-3xl">
             {item.data.workphotos.map((photo) => (
               <SliderItem>
                 <Image src={photo} alt={item.data.name} />
