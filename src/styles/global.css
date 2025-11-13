@@ -16,7 +16,7 @@
 
   --color-dark-action-primary-100: #3c2e0a;
   --color-dark-action-primary-200: #5a460f;
-  --color-dark-action-primary-500: #b28b1c;
+  --color-dark-action-primary-500: #71560e;
   --color-dark-action-primary-700: #d3aa34;
   --color-dark-action-primary-800: #e9bc50;
   --color-dark-action-primary-900: #f8db83;
@@ -30,6 +30,9 @@
 
   --color-action-primary: var(--color-action-primary-500);
   --color-action-secondary: var(--color-action-primary-700);
+
+  --color-background: var(--color-white);
+  --color-background-secondary: #f5f5f5;
 }
 
 .dark {
@@ -41,7 +44,49 @@
   --color-action-primary-900: var(--color-dark-action-primary-900);
 
   --color-neutral-50: var(--color-neutral-950);
+
+  --color-background: #121212;
+  --color-background-secondary: #1e1e1e;
 }
+
+.bogus{
+        --color-primary-1: #f3c130;
+        --color-primary-2: #91731d;
+        --color-secondary-1: #000;
+        --color-neutral-0: #FFF;
+        --color-neutral-1: #f5f5f5;
+        --color-neutral-2: #F0F0F0;
+        --color-neutral-3: #d9d9d9;
+        --color-neutral-4: #c4c4c4;
+        --color-neutral-5: #9d9d9d;
+        --color-neutral-6: #7b7b7b;
+        --color-neutral-7: #3d3d3d;
+        --color-neutral-8: #2B2B2B;
+        --color-neutral-9: #000;
+
+        --color-background: #F0F0F0;
+        --color-text: #000;
+}
+
+    .dark-mode {
+        --color-primary-1: #574512;
+        --color-primary-2: #f8db83;
+        --color-secondary-1: #ffffffde;
+        --color-neutral-0: #121212;
+        --color-neutral-1: #1e1e1e;
+        --color-neutral-2: #222222;
+        --color-neutral-3: #262626;
+        --color-neutral-4: #2B2B2B;
+        --color-neutral-5: #303030;
+        --color-neutral-6: #363636;
+        --color-neutral-7: #3D3D3D;
+        --color-neutral-8: #4F4F4F;
+        --color-neutral-9: #8C8C8C;
+
+        --color-background: #262626;
+        --color-text: #ffffffde;
+    }
+
 
 html {
   height: 100%;
@@ -201,84 +246,4 @@ svg.illustration-xxl {
   @apply h-auto w-full max-w-96;
 }
 
-/*
- :root {
-    --font-family: Montserrat, Calibri, sans-serif;
 
-    --font-size-scale-ratio: 1.2;
-    --font-size-xs: calc((1rem / var(--font-size-scale-ratio)) / var(--font-size-scale-ratio));
-    --font-size-s: calc(var(--font-size-xs) * var(--font-size-scale-ratio));
-    --font-size-m: calc(var(--font-size-s) * var(--font-size-scale-ratio));
-    --font-size-l: calc(var(--font-size-m) * var(--font-size-scale-ratio));
-    --font-size-xl: calc(var(--font-size-l) * var(--font-size-scale-ratio));
-    --font-size-xxl: calc(var(--font-size-xl) * var(--font-size-scale-ratio));
-    --font-size-xxxl: calc(var(--font-size-xxl) * var(--font-size-scale-ratio));
-
-    --font-weight-regular: 400;
-    --font-weight-semibold: 600;
-    --font-weight-bold: 700;
-    --font-weight-black: 900;
-
-    --spacing-ratio: 2;
-    --spacing-xxxs: calc(var(--spacing-xxs) / var(--spacing-ratio));
-    --spacing-xxs: calc(var(--spacing-xs) / var(--spacing-ratio));
-    --spacing-xs: calc(var(--spacing-s) / var(--spacing-ratio));
-    --spacing-s: calc(var(--spacing-base) / var(--spacing-ratio));
-    --spacing-base: 1rem;
-    --spacing-m: calc(var(--spacing-base) * var(--spacing-ratio));
-    --spacing-l: calc(var(--spacing-m) * var(--spacing-ratio));
-    --spacing-xl: calc(var(--spacing-l) * var(--spacing-ratio));
-    --spacing-xxl: calc(var(--spacing-xl) * var(--spacing-ratio));
-
-    --border-base: var(--spacing-xxs) solid var(--color-neutral-6);
-    --border-radius-rounded: 4px;
-
-    --transition-base: 0.3s ease;
-    --transition-fast: 0.15s ease-in-out;
-  --color-primary-1: #f3c130;
-    --color-primary-2: #91731d;
-    --color-secondary-1: #000;
-    --color-neutral-0: #FFF;
-    --color-neutral-1: #f5f5f5;
-    --color-neutral-2: #F0F0F0;
-    --color-neutral-3: #d9d9d9;
-    --color-neutral-4: #c4c4c4;
-    --color-neutral-5: #9d9d9d;
-    --color-neutral-6: #7b7b7b;
-    --color-neutral-7: #3d3d3d;
-    --color-neutral-8: #2B2B2B;
-    --color-neutral-9: #000;
-
-    --color-background: #F0F0F0;  Tailwind: gray-200
-    --color-text: #000;  Tailwind: black
-
-    --img-base-size: 6rem;
-    --img-scale-ratio: 2;
-    --img-xs: calc(var(--img-base-size) / var(--img-scale-ratio));
-    --img-s: calc(var(--img-xs) * var(--img-scale-ratio));
-    --img-m: calc(var(--img-s) * var(--img-scale-ratio) * var(--img-scale-ratio));
-    --img-l: calc(var(--img-m) * var(--img-scale-ratio));
-    --img-xl: calc(var(--img-l) * var(--img-scale-ratio));
-    --img-xxl: calc(var(--img-xl) * var(--img-scale-ratio));
-}
-
-.dark-mode {
-    --color-primary-1: #574512;  Tailwind: yellow-900
-    --color-primary-2: #f8db83;
-    --color-secondary-1: #ffffffde;
-    --color-neutral-0: #121212;  Tailwind: gray-950
-    --color-neutral-1: #1e1e1e;  Tailwind: gray-900
-    --color-neutral-2: #222222;  Tailwind: gray-900
-    --color-neutral-3: #262626;  Tailwind: gray-800
-    --color-neutral-4: #2B2B2B;  Tailwind: gray-800
-    --color-neutral-5: #303030;  Tailwind: gray-800
-    --color-neutral-6: #363636;  Tailwind: gray-700
-    --color-neutral-7: #3D3D3D;  Tailwind: gray-700
-    --color-neutral-8: #4F4F4F;  Tailwind: gray-600
-    --color-neutral-9: #8C8C8C;  Tailwind: gray-500
-
-    --color-background: #262626;  Tailwind: gray-800
-    --color-text: #ffffffde;  Tailwind: white/opacity-87
-}
-
-} */
