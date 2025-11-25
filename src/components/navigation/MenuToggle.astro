@@ -1,5 +1,6 @@
 <button
-  class="display flex flex-col items-center justify-center px-3 py-2 text-neutral-900 transition md:hidden dark:text-neutral-50"
+  id="menu-toggle"
+  class="display flex cursor-pointer flex-col items-center justify-center px-3 py-2 text-neutral-900 transition md:hidden dark:text-neutral-50"
   aria-label="Toggle menu"
   aria-haspopup="menu"
 >
@@ -7,3 +8,16 @@
   <span class="mb-1 block h-1 w-8 bg-current"></span>
   <span class="block h-1 w-8 bg-current"></span>
 </button>
+
+<script lang="ts">
+  const buttpn = document.getElementById("menu-toggle");
+
+  buttpn?.addEventListener("click", () => {
+    const nav = document.querySelector("nav");
+    if (nav) {
+      const isExpanded = nav.classList.contains("flex");
+      nav.classList.toggle("hidden", isExpanded);
+      nav.classList.toggle("flex", !isExpanded);
+    }
+  });
+</script>
