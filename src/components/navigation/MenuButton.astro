@@ -1,0 +1,33 @@
+<button
+  id="menu-button"
+  class="display flex cursor-pointer flex-col items-center justify-center px-3 py-2 text-neutral-900 transition-all active:scale-[0.9] md:hidden"
+  aria-label="Toggle menu"
+  aria-haspopup="menu"
+>
+  <span
+    class="block h-1 w-6 bg-neutral-900 transition-all duration-100 ease-out dark:bg-neutral-100 [.active_&]:translate-y-1.5"
+  >
+  </span>
+  <span
+    class="my-0.5 block h-1 w-6 bg-neutral-900 transition-all duration-100 ease-out dark:bg-neutral-100"
+  >
+  </span>
+  <span
+    class="block h-1 w-6 bg-neutral-900 transition-all duration-100 ease-out dark:bg-neutral-100 [.active_&]:-translate-y-1.5"
+  >
+  </span>
+</button>
+
+<script lang="ts">
+  const button = document.getElementById("menu-button");
+
+  button?.addEventListener("click", () => {
+    const nav = document.querySelector("nav");
+    if (nav) {
+      const isExpanded = nav.classList.contains("flex");
+      nav.classList.toggle("hidden", isExpanded);
+      nav.classList.toggle("flex", !isExpanded);
+      button.classList.toggle("active", !isExpanded);
+    }
+  });
+</script>
