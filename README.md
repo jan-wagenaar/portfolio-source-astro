@@ -55,14 +55,8 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 
 - blog
   - add blog components
-    - blog layouts
-    - code
-    - images?
+    - custom components
   - extract images from external cdn
   - fix headings of blog posts
-- work
-  - add slider
-  - migrate images from work posts
-- add mobile menu
-- align colours with old site
 - Customize 404 page
+- add seo content
