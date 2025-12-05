@@ -1,7 +1,12 @@
 ---
 import Row from "@layouts/Row.astro";
+import ScrollIndicator from "@components/interaction/ScrollIndicator.astro";
 ---
 
-<Row reversed extendedClass="md:h-[50vw] md:max-h-200 md:*:basis-1/2">
+<Row
+  reversed
+  extendedClass="relative md:h-[50vw] md:*:first:basis-1/2 md:*:nth-2:basis-1/2 md:max-h-160"
+>
   <slot />
+  <ScrollIndicator />
 </Row>
