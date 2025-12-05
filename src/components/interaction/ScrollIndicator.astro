@@ -1,0 +1,37 @@
+<button
+  id="scroll-hint"
+  class="hover:animation-play-state:paused] animation-duration-100 absolute right-4 bottom-0 z-1 hidden rotate-90 cursor-pointer flex-row gap-2 font-bold motion-safe:animate-[bounce-down_2s_infinite] md:flex"
+>
+  Scroll
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 11" class="w-6"
+    ><path
+      class="fill-stone-800 dark:fill-stone-300"
+      d="M25.5,11a.51.51,0,0,1-.31-.11.5.5,0,0,1-.08-.7L28.46,6H.5a.5.5,0,0,1,0-1h28L25.11.81a.5.5,0,1,1,.78-.62l4,5A.52.52,0,0,1,30,5.5a.47.47,0,0,1-.11.31l-4,5A.48.48,0,0,1,25.5,11Z"
+    ></path></svg
+  >
+</button>
+<style>
+  @keyframes bounce-down {
+    0%,
+    100% {
+      transform: translateX(-25%);
+      animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    }
+    50% {
+      transform: translateX(0);
+      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    }
+  }
+</style>
+
+<script>
+  const scrollHints = document.querySelectorAll("#scroll-hint");
+  scrollHints.forEach((scrollHint) => {
+    scrollHint.addEventListener("click", () => {
+      window.scrollBy({
+        top: window.innerHeight / 2,
+        behavior: "smooth",
+      });
+    });
+  });
+</script>
