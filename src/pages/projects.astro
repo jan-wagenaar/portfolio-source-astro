@@ -20,7 +20,7 @@ const allCategories = [
 ];
 ---
 
-<Layout title="Projects" description="TODO">
+<Layout title="Projects">
   <Row fullHeight>
     <RowItem inlineCenter gap={8} extendedClass="max-w-6xl">
       <h1 class="">Projects</h1>
@@ -33,7 +33,7 @@ const allCategories = [
           sortedWork.map((item) => (
             <li class="max-w-md" data-type={item.data.type}>
               <a
-                class="group relative mb-4 flex flex-col transition-all duration-150 ease-in-out"
+                class="group relative mb-4 flex flex-col"
                 href={`/projects/${item.data.slug}`}
               >
                 {item.data.featuredImage && (
