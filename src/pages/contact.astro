@@ -8,9 +8,12 @@ import ContactPhone from "@components/screens/contact/ContactPhone.astro";
 import ContactEmail from "@components/screens/contact/ContactEmail.astro";
 
 import IllustrationContact from "../assets/illustrations/contact-coffee.svg";
+
+const pageDescription =
+  "Want to talk work, ideas, or tech? This is where to reach me—whether you’re a recruiter, a developer, or just curious.";
 ---
 
-<Layout title="Contact" description="TODO">
+<Layout title="Contact" description={pageDescription}>
   <Row reversed extendedClass="md:h-100">
     <ConstrainedContentItem
       bgColor="bg-action-primary"

@@ -9,16 +9,16 @@ import Link from "@components/interaction/Link.astro";
 import PostFallback from "@assets/illustrations/post-fallback.svg";
 import PostExcerpt from "@igor.dvlpr/astro-post-excerpt";
 
+const pageDescription =
+  "Notes from the trenches. Articles about low-code, web development, experiments, and ideas I run into while building things—written for developers who enjoy thinking as much as coding.";
+
 const posts = await getCollection("posts");
 const sortedPosts = posts.sort(
   (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
 );
-
-console.log("test");
-console.log(PostFallback);
 ---
 
-<Layout title="Blog" description="TODO">
+<Layout title="Blog" description={pageDescription}>
   <Row>
     <ConstrainedContentItem
       maxWidth="lg"
@@ -31,7 +31,7 @@ console.log(PostFallback);
           sortedPosts.map((post) => (
             <li>
               <div class="mb-4 flex flex-col items-center gap-8 md:flex-row">
-                <a href={`/blog/${post.data.slug}`} class="flex-shrink-0">
+                <a href={`/blog/${post.data.slug}`} class="shrink-0">
                   <Image
                     src={post.data.cover ?? PostFallback}
                     alt={post.data.title}

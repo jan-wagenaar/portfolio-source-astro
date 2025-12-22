@@ -18,9 +18,12 @@ import AboutEducation from "@assets/illustrations/about-education.svg";
 import SkillsList from "@components/screens/about/SkillsList.astro";
 import ExperienceList from "@components/screens/about/ExperienceList.astro";
 import EducationList from "@components/screens/about/EducationList.astro";
+
+const pageDescription =
+  "Zoom in on me: my background as a developer, what I'm good at, and how I think about building software that's practical, maintainable, and worth the effort.";
 ---
 
-<Layout title="About" description="TODO">
+<Layout title="About" description={pageDescription}>
   <Hero>
     <ConstrainedContentItem>
       <h1>Hi, I'm Jan</h1>
