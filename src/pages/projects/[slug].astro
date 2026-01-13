@@ -26,9 +26,9 @@ const { item, projectCategory } = Astro.props;
 const { Content } = await render(item);
 ---
 
-<Layout title="Projects" description="TODO">
+<Layout title={`Projects - ${item.data.name}`}>
   <Row fullHeight>
-    <RowItem inlineCenter blockCenter>
+    <RowItem inlineCenter blockCenter extendedClass="min-w-0">
       {
         item.data.workphotos && item.data.workphotos.length > 0 && (
           <Slider class="max-h-3xl">
@@ -41,9 +41,7 @@ const { Content } = await render(item);
         )
       }
     </RowItem>
-
-    <!-- TODO: fix shrinking unequal -->
-    <RowItem blockCenter gap={8}>
+    <RowItem blockCenter gap={8} extendedClass="min-w-0">
       <div class="mb-8 flex flex-col items-start gap-4">
         <Link href="/projects">
           <Icon name="fa7-solid:chevron-left" /> Back to projects</Link
