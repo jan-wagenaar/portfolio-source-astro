@@ -1,24 +1,31 @@
 ---
 import type { CollectionEntry } from "astro:content";
-
+import { formatMonthYear } from "@lib/datetime/format";
 import Accordion from "@components/interaction/Accordion.astro";
 import Tag from "@components/content/Tag.astro";
 
 interface Props {
-  Item: CollectionEntry<"experience">;
+  item: CollectionEntry<"experience">;
 }
 
-const { Item } = Astro.props;
+const { item } = Astro.props;
 
-if (!Item) {
-  throw new Error("Item is required in experience items");
+if (!item) {
+  throw new Error("item is required in experience items");
 }
 ---
 
-<Accordion title={Item.data.organizationName}>
+<Accordion title={item.data.organizationName}>
   <div class="flex flex-col items-start gap-4">
-    <span>{Item.data.startedOn} - {Item.data.leftOn}</span>
-    <Tag>{Item.data.jobTitle}</Tag>
-    <p>{Item.data.description}</p>
+    {
+      item.data.startedOn && item.data.leftOn && (
+        <span>
+          {formatMonthYear(item.data.startedOn)} -{" "}
+          {formatMonthYear(item.data.leftOn)}
+        </span>
+      )
+    }
+    <Tag>{item.data.jobTitle}</Tag>
+    <p>{item.data.description}</p>
   </div>
 </Accordion>

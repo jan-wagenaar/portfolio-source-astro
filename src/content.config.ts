@@ -19,8 +19,8 @@ const experience = defineCollection({
     jobTitle: z.string(),
     organizationName: z.string(),
     organizationURL: z.string().nullable().optional(),
-    startedOn: z.string(),
-    leftOn: z.string().nullable().optional(),
+    startedOn: z.coerce.date(),
+    leftOn: z.coerce.date().nullable().optional(),
     description: z.string(),
   }),
 });
@@ -33,7 +33,7 @@ const education = defineCollection({
     organizationName: z.string(),
     organizationURL: z.string().nullable().optional(),
     description: z.string(),
-    date: z.string(),
+    date: z.coerce.date(),
   }),
 });
 
@@ -47,8 +47,8 @@ const work = defineCollection({
       demoURL: z.string().optional(),
       featuredImage: image().optional().nullable(),
       workphotos: z.array(image()).optional(),
-      createdAt: z.string().datetime(),
-      updatedAt: z.string().datetime(),
+      createdAt: z.coerce.date(),
+      updatedAt: z.coerce.date(),
     }),
 });
 
@@ -64,8 +64,8 @@ const posts = defineCollection({
         metaDescription: z.string().max(160).optional(),
         keywords: z.string(),
       }),
-      createdAt: z.string().datetime(),
-      updatedAt: z.string().datetime(),
+      createdAt: z.coerce.date(),
+      updatedAt: z.coerce.date(),
     }),
 });
 

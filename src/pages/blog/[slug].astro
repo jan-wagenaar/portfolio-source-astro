@@ -5,7 +5,7 @@ import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import customComponents from "@components/content/custom-components";
 import Prose from "@components/content/Prose.astro";
-import formatDate from "@lib/datetime/format";
+import { formatDate } from "@lib/datetime/format";
 import { Image } from "astro:assets";
 import Link from "@components/interaction/Link.astro";
 import { Icon } from "astro-icon/components";
@@ -20,10 +20,13 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-// TODO: add description and keywords
 ---
 
-<Layout title="Blog" description="TODO">
+<Layout
+  title=`Blog - ${post.data.title}`
+  description={post.data.SEO.metaDescription}
+  keywords={post.data.SEO.keywords}
+>
   <Row>
     <RowItem inlineCenter>
       <Prose>

@@ -4,8 +4,22 @@ import AccordionGroup from "@components/interaction/AccordionGroup.astro";
 import ExperienceItem from "@components/screens/about/ExperienceItem.astro";
 
 const allExperience = await getCollection("experience");
+
+// sort by leftOn first (nulls/undefined last), then by startedOn descending
+const sortedExperience = allExperience.sort((a, b) => {
+  const leftOnA = a.data.leftOn ? a.data.leftOn.getTime() : Infinity;
+  const leftOnB = b.data.leftOn ? b.data.leftOn.getTime() : Infinity;
+
+  if (leftOnA !== leftOnB) {
+    return leftOnB - leftOnA; // newest leftOn first
+  }
+
+  const startedOnA = a.data.startedOn.getTime();
+  const startedOnB = b.data.startedOn.getTime();
+  return startedOnB - startedOnA; // newest startedOn first
+});
 ---
 
 <AccordionGroup>
-  {allExperience.map((item) => <ExperienceItem Item={item} />)}
+  {sortedExperience.map((item) => <ExperienceItem item={item} />)}
 </AccordionGroup>
