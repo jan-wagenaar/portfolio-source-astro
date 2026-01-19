@@ -66,6 +66,7 @@ const posts = defineCollection({
       }),
       createdAt: z.coerce.date(),
       updatedAt: z.coerce.date(),
+      draft: z.boolean().optional(),
     }),
 });
 

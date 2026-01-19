@@ -12,7 +12,9 @@ import PostExcerpt from "@igor.dvlpr/astro-post-excerpt";
 const pageDescription =
   "Notes from the trenches. Articles about low-code, web development, experiments, and ideas I run into while building things—written for developers who enjoy thinking as much as coding.";
 
-const posts = await getCollection("posts");
+const posts = await getCollection("posts", ({ data }) => {
+  return data.draft !== true;
+});
 const sortedPosts = posts.sort(
   (a, b) => b.data.createdAt.getTime() - a.data.createdAt.getTime(),
 );
@@ -30,7 +32,7 @@ const sortedPosts = posts.sort(
         {
           sortedPosts.map((post) => (
             <li>
-              <div class="mb-4 flex flex-col items-center gap-8 md:flex-row">
+              <div class="mb-4 flex flex-col items-start gap-8 md:flex-row">
                 <a href={`/blog/${post.data.slug}`} class="shrink-0">
                   <Image
                     src={post.data.cover ?? PostFallback}
@@ -38,18 +40,18 @@ const sortedPosts = posts.sort(
                     layout="constrained"
                     fit="cover"
                     position="center"
-                    height={150}
-                    width={150}
+                    height={180}
+                    width={180}
                   />
                 </a>
 
                 <div>
                   <a href={`/blog/${post.data.slug}`}>
-                    <h2 class="text-lg">{post.data.title}</h2>
+                    <h2 class="pb-2 text-xl">{post.data.title}</h2>
                   </a>
                   <p class="max-w-prose text-neutral-700 dark:text-neutral-300">
                     {/* eslint-disable-next-line @typescript-eslint/no-explicit-any */}
-                    <PostExcerpt post={post as any} words={30} addEllipsis />
+                    <PostExcerpt post={post as any} words={20} addEllipsis />
                   </p>
 
                   <Link href={`/blog/${post.data.slug}`}>Read more</Link>
