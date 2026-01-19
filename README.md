@@ -54,9 +54,8 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 ## TODO
 
 - blog
-  - add blog components
-    - custom components
   - extract images from external cdn
   - fix headings of blog posts
 - Customize 404 page
 - add seo content
+- footer

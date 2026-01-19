@@ -49,27 +49,29 @@
   --color-background-secondary: #1e1e1e;
 }
 
-html {
-  height: 100%;
-  font-size: 112.5%;
-}
+@layer base {
+  html {
+    height: 100%;
+    font-size: 112.5%;
+  }
 
-/* Typography */
+  /* Typography */
 
-h1 {
-  @apply text-3xl font-bold;
-}
+  h1 {
+    @apply text-3xl font-bold;
+  }
 
-h2 {
-  @apply text-2xl font-bold;
-}
+  h2 {
+    @apply text-2xl font-bold;
+  }
 
-h3 {
-  @apply text-xl font-bold;
-}
+  h3 {
+    @apply text-xl font-bold;
+  }
 
-p {
-  @apply text-base;
+  p {
+    @apply text-base;
+  }
 }
 
 svg {
