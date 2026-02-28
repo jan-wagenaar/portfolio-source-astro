@@ -11,7 +11,8 @@ const { href, inNewTab, ...props } = Astro.props;
 
 <a
   {href}
-  target={inNewTab ? "_blank" : ""}
+  target={inNewTab ? "_blank" : undefined}
+  rel={inNewTab ? "noopener noreferrer" : undefined}
   class="inline-flex bg-neutral-900 px-6 py-4 font-bold text-neutral-50 transition-colors duration-300 hover:underline hover:decoration-1 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-400"
   {...props}
 >

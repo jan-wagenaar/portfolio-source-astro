@@ -5,6 +5,7 @@ import Row from "@layouts/Row.astro";
 import RowItem from "@layouts/RowItem.astro";
 import ButtonGroup from "@components/interaction/ButtonGroup.astro";
 import PROJECT_CATEGORIES from "@app-types/work";
+import { Image } from "astro:assets";
 
 const workItems = await getCollection("work");
 const sortedWork = workItems.sort(
@@ -37,9 +38,11 @@ const allCategories = [
                 href={`/projects/${item.data.slug}`}
               >
                 {item.data.featuredImage && (
-                  <img
-                    src={item.data.featuredImage.src}
+                  <Image
+                    src={item.data.featuredImage}
                     alt={item.data.name}
+                    width={400}
+                    height={400}
                     class="z-0 aspect-square object-cover transition-all duration-150 ease-in-out group-hover:brightness-50 group-focus:brightness-50"
                   />
                 )}
@@ -70,12 +73,8 @@ const allCategories = [
     'input[name="button-group"]',
   ) as NodeListOf<HTMLInputElement>;
   const gallery = document.querySelector("#project-gallery");
-  console.log(radioGroupItems);
-  console.log(gallery);
-
   radioGroupItems.forEach((item) => {
     item.addEventListener("change", (event) => {
-      console.log(event);
       const target = event.target as HTMLInputElement;
       if (gallery) {
         if (target.value === "all") {
