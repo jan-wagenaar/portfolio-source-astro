@@ -1,29 +1,24 @@
 ---
-const year = new Date().getFullYear();
+import Baselink from "@components/interaction/Baselink.astro";
+import Linkedin from "@assets/illustrations/linkedin.svg";
+import Github from "@assets/illustrations/github.svg";
 ---
 
 <footer
-  class="flex shrink-0 items-center justify-between px-8 py-4 pb-16 text-sm text-neutral-500 md:pb-4 dark:text-neutral-400"
+  class="flex shrink-0 items-center justify-center gap-8 bg-neutral-700 p-8 pb-20 md:pb-8"
 >
-  <p>© {year} Jan Wagenaar</p>
-  <nav aria-label="Social links" class="flex gap-4">
-    <a
-      href="https://www.linkedin.com/in/jan-wagenaar/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Visit Jan Wagenaar's LinkedIn profile"
-      class="hover:text-action-primary transition-colors"
-    >
-      LinkedIn
-    </a>
-    <a
-      href="https://github.com/jan-wagenaar"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Visit Jan Wagenaar's GitHub profile"
-      class="hover:text-action-primary transition-colors"
-    >
-      GitHub
-    </a>
-  </nav>
+  <Baselink
+    href="https://www.linkedin.com/in/jan-wagenaar/"
+    inNewTab
+    aria-label="Visit Jan Wagenaar's BaselinkedIn profile"
+  >
+    <Linkedin class="size-8 fill-white" />
+  </Baselink>
+  <Baselink
+    href="https://github.com/jan-wagenaar"
+    inNewTab
+    aria-label="Visit Jan Wagenaar's GitHub profile"
+  >
+    <Github class="size-8 fill-white" />
+  </Baselink>
 </footer>
