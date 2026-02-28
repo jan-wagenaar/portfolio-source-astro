@@ -5,36 +5,6 @@ updates:
     schedule:
       interval: "monthly"
     groups:
-      astro:
+      all:
         patterns:
-          - "astro"
-          - "@astrojs/*"
-          - "astro-*"
-      tailwind:
-        patterns:
-          - "tailwindcss"
-          - "@tailwindcss/*"
-      eslint:
-        patterns:
-          - "eslint"
-          - "eslint-*"
-          - "@eslint/*"
-          - "@typescript-eslint/*"
-          - "typescript-eslint"
-          - "globals"
-      prettier:
-        patterns:
-          - "prettier"
-          - "prettier-plugin-*"
-      testing:
-        patterns:
-          - "vitest"
-          - "@vitest/*"
-      typescript:
-        patterns:
-          - "typescript"
-      tooling:
-        patterns:
-          - "husky"
-          - "lint-staged"
-          - "vite-*"
+          - "*"
