@@ -52,17 +52,17 @@ Personal portfolio website built with [Astro](https://astro.build), featuring bl
 
 All commands are run from the root of the project:
 
-| Command              | Action                                        |
-| :------------------- | :-------------------------------------------- |
-| `bun install`        | Install dependencies                          |
-| `bun dev`            | Start local dev server at `localhost:4321`    |
-| `bun build`          | Build production site to `./dist/`            |
-| `bun preview`        | Preview the production build locally          |
-| `bun lint`           | Run ESLint                                    |
-| `bun format`         | Run Prettier on all files                     |
-| `bun test`           | Run Vitest tests                              |
-| `bun coverage`       | Run tests with coverage report                |
-| `bun astro ...`      | Run Astro CLI commands (e.g. `astro check`)   |
+| Command         | Action                                      |
+| :-------------- | :------------------------------------------ |
+| `bun install`   | Install dependencies                        |
+| `bun dev`       | Start local dev server at `localhost:4321`  |
+| `bun build`     | Build production site to `./dist/`          |
+| `bun preview`   | Preview the production build locally        |
+| `bun lint`      | Run ESLint                                  |
+| `bun format`    | Run Prettier on all files                   |
+| `bun test`      | Run Vitest tests                            |
+| `bun coverage`  | Run tests with coverage report              |
+| `bun astro ...` | Run Astro CLI commands (e.g. `astro check`) |
 
 ## ✍️ Adding a Blog Post
 
@@ -75,11 +75,11 @@ All commands are run from the root of the project:
 ---
 slug: "your-post-slug"
 title: "Your Post Title"
-cover: "./img/your-cover-image.png"   # optional
+cover: "./img/your-cover-image.png" # optional
 SEO:
-  metaTitle: "SEO title (max 60 chars)"         # optional
-  metaDescription: "SEO description (max 160 chars)"  # optional
-  keywords: "comma, separated, keywords"        # required
+  metaTitle: "SEO title (max 60 chars)" # optional
+  metaDescription: "SEO description (max 160 chars)" # optional
+  keywords: "comma, separated, keywords" # required
 createdAt: "2024-01-01T00:00:00.000Z"
 updatedAt: "2024-01-01T00:00:00.000Z"
 ---
@@ -102,10 +102,10 @@ Your post content here (supports MDX/Markdown).
 ---
 slug: "your-project-slug"
 name: "Project Name"
-type: "web-development"    # "web-development" or "low-code"
-demoURL: "https://example.com"   # optional: URL to a live demo
-featuredImage: "img/your-featured-image.png"   # optional
-workphotos:                # optional: array of additional screenshots
+type: "web-development" # "web-development" or "low-code"
+demoURL: "https://example.com" # optional: URL to a live demo
+featuredImage: "img/your-featured-image.png" # optional
+workphotos: # optional: array of additional screenshots
   - "img/screenshot-1.png"
   - "img/screenshot-2.png"
 createdAt: "2024-01-01T00:00:00.000Z"
@@ -125,40 +125,40 @@ Short description of the project.
 
 Add or edit objects in the array. Each skill has:
 
-| Field             | Type                                              | Description                         |
-| :---------------- | :------------------------------------------------ | :---------------------------------- |
-| `id`              | `number`                                          | Unique integer ID                   |
-| `name`            | `string`                                          | Skill name                          |
-| `level`           | `"Elementary" \| "Intermediate" \| "Advanced"`   | Proficiency level                   |
-| `order`           | `number`                                          | Display order (ascending)           |
-| `organizationURL` | `string \| null`                                  | Optional link to the skill/org site |
+| Field             | Type                                           | Description                         |
+| :---------------- | :--------------------------------------------- | :---------------------------------- |
+| `id`              | `number`                                       | Unique integer ID                   |
+| `name`            | `string`                                       | Skill name                          |
+| `level`           | `"Elementary" \| "Intermediate" \| "Advanced"` | Proficiency level                   |
+| `order`           | `number`                                       | Display order (ascending)           |
+| `organizationURL` | `string \| null`                               | Optional link to the skill/org site |
 
 ### Work Experience — `src/content/experience.json`
 
 Add or edit objects in the array. Each entry has:
 
-| Field              | Type             | Description                              |
-| :----------------- | :--------------- | :--------------------------------------- |
-| `id`               | `number`         | Unique integer ID                        |
-| `jobTitle`         | `string`         | Job title                                |
-| `organizationName` | `string`         | Employer name                            |
-| `organizationURL`  | `string \| null` | Optional employer website URL            |
-| `startedOn`        | `string` (date)  | Start date, e.g. `"2023-11-01"`          |
-| `leftOn`           | `string \| null` | End date, or `null` if current position  |
-| `description`      | `string`         | Description of the role                  |
+| Field              | Type             | Description                             |
+| :----------------- | :--------------- | :-------------------------------------- |
+| `id`               | `number`         | Unique integer ID                       |
+| `jobTitle`         | `string`         | Job title                               |
+| `organizationName` | `string`         | Employer name                           |
+| `organizationURL`  | `string \| null` | Optional employer website URL           |
+| `startedOn`        | `string` (date)  | Start date, e.g. `"2023-11-01"`         |
+| `leftOn`           | `string \| null` | End date, or `null` if current position |
+| `description`      | `string`         | Description of the role                 |
 
 ### Education & Certifications — `src/content/education.json`
 
 Add or edit objects in the array. Each entry has:
 
-| Field              | Type             | Description                              |
-| :----------------- | :--------------- | :--------------------------------------- |
-| `id`               | `number`         | Unique integer ID                        |
-| `name`             | `string`         | Course / degree / certification name     |
-| `organizationName` | `string`         | Issuing organization                     |
-| `organizationURL`  | `string \| null` | Optional organization website URL        |
-| `description`      | `string`         | Short description                        |
-| `date`             | `string` (date)  | Completion date, e.g. `"2024-06-01"`     |
+| Field              | Type             | Description                          |
+| :----------------- | :--------------- | :----------------------------------- |
+| `id`               | `number`         | Unique integer ID                    |
+| `name`             | `string`         | Course / degree / certification name |
+| `organizationName` | `string`         | Issuing organization                 |
+| `organizationURL`  | `string \| null` | Optional organization website URL    |
+| `description`      | `string`         | Short description                    |
+| `date`             | `string` (date)  | Completion date, e.g. `"2024-06-01"` |
 
 ## TODO
 
