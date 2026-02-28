@@ -23,4 +23,7 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
+# npm lock file (project uses bun)
+package-lock.json
+
 migrate
