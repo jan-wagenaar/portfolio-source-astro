@@ -63,7 +63,6 @@ import { Icon } from "astro-icon/components";
   }
 
   const handleToggleClick = ({ target: { checked: isDark } }) => {
-    console.log("Theme toggle clicked:", isDark ? "dark" : "light");
     const root = document.documentElement;
     root.classList.toggle("dark", isDark);
 

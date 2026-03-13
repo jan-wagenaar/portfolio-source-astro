@@ -1,5 +1,6 @@
 ---
 import type { HTMLAttributes } from "astro/types";
+import { isExternalUrl } from "../../lib/url/isExternalUrl";
 
 interface Props extends HTMLAttributes<"a"> {
   href: string;
@@ -9,4 +10,10 @@ interface Props extends HTMLAttributes<"a"> {
 const { href, inNewTab, ...props } = Astro.props;
 ---
 
-<a {href} target={inNewTab ? "_blank" : ""} {...props}><slot /> </a>
+<a
+  {href}
+  target={inNewTab ? "_blank" : undefined}
+  rel={isExternalUrl(href) ? "noopener noreferrer" : undefined}
+  {...props}
+><slot /></a
+>
