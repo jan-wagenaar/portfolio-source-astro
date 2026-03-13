@@ -50,5 +50,6 @@
     "astro": "astro",
     "prepare": "husky"
   },
-  "type": "module"
+  "type": "module",
+  "packageManager": "bun@1.3.10"
 }
