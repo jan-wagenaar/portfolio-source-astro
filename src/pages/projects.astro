@@ -9,7 +9,7 @@ import { Image } from "astro:assets";
 
 const workItems = await getCollection("work");
 const sortedWork = workItems.sort(
-  (a, b) => Date.parse(b.data.createdAt) - Date.parse(a.data.createdAt),
+  (a, b) => b.data.createdAt.getTime() - a.data.createdAt.getTime(),
 );
 
 const allCategories = [
