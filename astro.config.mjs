@@ -31,17 +31,14 @@ export default defineConfig({
     ],
   },
   integrations: [icon(), mdx()],
-  experimental: {
-    fonts: [
-      {
-        provider: fontProviders.google(),
-        name: "Montserrat",
-        cssVariable: "--font-montserrat",
-
-        weights: [400, 500, 600, 700],
-        styles: ["normal"],
-        subsets: ["latin"],
-      },
-    ],
-  },
+  fonts: [
+    {
+      provider: fontProviders.google(),
+      name: "Montserrat",
+      cssVariable: "--font-montserrat",
+      weights: [400, 500, 600, 700],
+      styles: ["normal"],
+      subsets: ["latin"],
+    },
+  ],
 });
