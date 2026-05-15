@@ -6,16 +6,18 @@ import BaseLink from "@components/interaction/BaseLink.astro";
 ---
 
 <footer
-  class="grid h-20 grid-cols-3 items-center justify-center bg-neutral-700 md:px-18"
+  class="grid h-20 [grid-template-columns:[footer-start]_minmax(0,1fr)_[footer-center]_auto_[footer-end]_minmax(0,1fr)] items-center bg-neutral-700 md:px-18"
 >
   <!-- TODO: fix logo stretching over column horizontal space -->
   <BaseLink
     href="/"
-    class="hidden h-full items-stretch justify-start md:inline-flex"
+    class="[grid-column:footer-start_/_footer-center] hidden h-full items-stretch justify-start md:inline-flex"
   >
     <FooterLogo class="flex h-18 w-auto fill-neutral-100" />
   </BaseLink>
-  <ul class="flex justify-center gap-8 p-8">
+  <ul
+    class="[grid-column:footer-center] flex justify-center gap-8 justify-self-center p-8"
+  >
     <li>
       <BaseLink href="https://www.linkedin.com/in/jan-wagenaar/"
         ><LinkedInLogo class="h-6 w-auto fill-neutral-100" /></BaseLink
