@@ -1,25 +1,27 @@
 const formatter = new Intl.DateTimeFormat("nl-NL");
+const monthYearFormatter = new Intl.DateTimeFormat("en-US", {
+  year: "numeric",
+  month: "short",
+});
+
+function isValidDate(date: Date): boolean {
+  return date instanceof Date && !Number.isNaN(date.getTime());
+}
 
 export function formatDate(date: Date): string {
-  let formattedDate = "";
-  try {
-    formattedDate = formatter.format(date);
-  } catch (e) {
-    console.error("Error formatting date:", e);
+  if (!isValidDate(date)) {
+    console.error("Error formatting date: invalid Date object");
+    return "";
   }
-  return formattedDate;
+
+  return formatter.format(date);
 }
 
 export function formatMonthYear(date: Date): string {
-  const monthYearFormatter = new Intl.DateTimeFormat("en-US", {
-    year: "numeric",
-    month: "short",
-  });
-  let formattedDate = "";
-  try {
-    formattedDate = monthYearFormatter.format(date);
-  } catch (e) {
-    console.error("Error formatting month and year:", e);
+  if (!isValidDate(date)) {
+    console.error("Error formatting month and year: invalid Date object");
+    return "";
   }
-  return formattedDate;
+
+  return monthYearFormatter.format(date);
 }

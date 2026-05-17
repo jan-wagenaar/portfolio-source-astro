@@ -13,7 +13,7 @@ const setupErrorTest = (input: Date) => {
 
 describe("formatDate", () => {
   it("formats a valid date using nl-NL locale", () => {
-    const date = new Date("2020-01-02T03:04:05Z");
+    const date = new Date(2020, 0, 2, 3, 4, 5);
     const result = formatDate(date);
     expect(result).toBe("2-1-2020");
   });
@@ -39,7 +39,7 @@ describe("formatMonthYear", () => {
   };
 
   it("formats a valid date to abbreviated month and year", () => {
-    const date = new Date("2016-01-15T00:00:00Z");
+    const date = new Date(2016, 0, 15);
     const result = formatMonthYear(date);
     expect(result).toBe("Jan 2016");
   });
@@ -51,25 +51,25 @@ describe("formatMonthYear", () => {
   });
 
   it("formats end of year correctly", () => {
-    const date = new Date("2016-12-31T23:59:59Z");
+    const date = new Date(2016, 11, 31, 23, 59, 59);
     const result = formatMonthYear(date);
     expect(result).toBe("Dec 2016");
   });
 
   it("formats leap day correctly", () => {
-    const date = new Date("2020-02-29T12:00:00Z");
+    const date = new Date(2020, 1, 29, 12, 0, 0);
     const result = formatMonthYear(date);
     expect(result).toBe("Feb 2020");
   });
 
   it("uses the expected September abbreviation (edge case: Sep vs Sept)", () => {
-    const date = new Date("2017-09-10T00:00:00Z");
+    const date = new Date(2017, 8, 10);
     const result = formatMonthYear(date);
     expect(result).toBe("Sep 2017");
   });
 
   it("formats old dates", () => {
-    const date = new Date("1900-05-10T00:00:00Z");
+    const date = new Date(1900, 4, 10);
     const result = formatMonthYear(date);
     expect(result).toBe("May 1900");
   });
