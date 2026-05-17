@@ -32,16 +32,18 @@ const sortedPosts = posts.sort(
         {
           sortedPosts.map((post) => (
             <li>
-              <div class="mb-4 flex flex-col items-start gap-8 md:flex-row">
-                <a href={`/blog/${post.data.slug}`} class="shrink-0">
+              <div class="mb-4 flex flex-col items-start gap-4 md:flex-row md:gap-8">
+                <a
+                  href={`/blog/${post.data.slug}`}
+                  class="flex w-full shrink-0 md:h-48 md:w-48"
+                >
                   <Image
                     src={post.data.cover ?? PostFallback}
                     alt={post.data.title}
                     layout="constrained"
                     fit="cover"
                     position="center"
-                    height={180}
-                    width={180}
+                    class="object-cover"
                   />
                 </a>
 
