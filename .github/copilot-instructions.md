@@ -13,3 +13,4 @@ This repository uses **Bun** (v1.3.10) exclusively as the package manager and ru
 - Never use npm, yarn, or pnpm
 - Do not generate `package-lock.json`
 - The lockfile for this project is `bun.lock`
+  For blog post writing guidance, see `.github/instructions/blog-writer.instructions.md`.
