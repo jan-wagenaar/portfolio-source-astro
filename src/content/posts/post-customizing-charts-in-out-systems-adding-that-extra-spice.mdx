@@ -1,11 +1,11 @@
 ---
 slug: "customizing-charts-in-out-systems-adding-that-extra-spice"
-title: "Customizing Charts in OutSystems: Adding that extra spice with JavaScript "
+title: "Customizing Charts in OutSystems: Adding that extra spice with JavaScript"
 createdAt: "2025-02-17T21:35:58.893Z"
 updatedAt: "2025-02-25T20:15:58.052Z"
 SEO:
   metaTitle: "Customizing Charts in OutSystems with JavaScript"
-  metaDescription: "Learn how to customize OutSystems Charts using JavaScript and HighCharts to unlock advanced features like tooltip formatting in your OutSystems app.."
+  metaDescription: "Learn how to customize OutSystems Charts using JavaScript and HighCharts to unlock advanced features like tooltip formatting in your OutSystems app."
   keywords: "OutSystems Charts, HighCharts OutSystems, customize charts OutSystems, OutSystems JavaScript, OutSystems Chart API, HighCharts customization, OutSystems data visualization, OutSystems updateProviderConfigs, HighCharts update method, OutSystems chart formatting, OutSystems advanced charts, OutSystems tooltip customization, HighCharts JSON config, OutSystems UI customization, OutSystems chart extensions, OutSystems low-code customization, HighCharts OutSystems integration, OutSystems graph customization, OutSystems dashboard enhancements, OutSystems chart tutorial"
 cover: "./img/cover_cd44f1762b.png"
 coverAlt: cover showing a chart with a magic wand
@@ -36,7 +36,7 @@ const config = {
     text: "Countries/regions with highest Gt CO<sub>2</sub>-emissions",
   },
   subtitle: {
-    text: "Source: <a href="https://energiogklima.no/klimavakten/land-med-hoyest-utslipp/" target="_blank">Energi og Klima</a>',
+    text: 'Source: <a href="https://energiogklima.no/klimavakten/land-med-hoyest-utslipp/" target="_blank">Energi og Klima</a>',
   },
   tooltip: {
     format: "{#each points}<span style='color:{series.color}'>{series.name}</span>: <b>{point.percentage:.1f}%</b> ({point.y:,.1f} billion Gt)</br>{/each}",
@@ -51,7 +51,7 @@ const config = {
 };
 ```
 
-I've already provided it on the sample, so that you don't to fiddle with that.
+I've already provided it on the sample, so that you don't have to fiddle with that.
 
 #### Method 1: UpdateProviderConfigs
 
@@ -69,7 +69,7 @@ OutSystems provides a JavaScript API for updating chart configurations while kee
 
 ❌ Does not allow passing functions
 
-One major limitation of this methid is that it does not allow passing functions (like custom tooltip formatters or event handlers) due to security restrictions.
+One major limitation of this method is that it does not allow passing functions (like custom tooltip formatters or event handlers) due to security restrictions.
 
 ##### Example:
 
