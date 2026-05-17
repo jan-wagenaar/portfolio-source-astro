@@ -1,4 +1,4 @@
-name: Deploy blog on avonture.be
+name: Deploy blog
 
 on:
   push:
@@ -11,20 +11,23 @@ permissions:
 
 jobs:
   deploy:
-    name: Deploy blog on avonture.be
+    name: Deploy blog
     runs-on: ubuntu-latest
     environment: production
     if: startsWith(github.event.head_commit.message, 'wip') == false
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
 
       - name: Setup Bun
         uses: oven-sh/setup-bun@v1
-        with:
-          bun-version: 1.3.14
 
-      - name: Cache Bun dependencies
+      - name: Cache dependencies
         id: cache-bun
         uses: actions/cache@v4
         with:
