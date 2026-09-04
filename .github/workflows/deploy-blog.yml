@@ -5,6 +5,12 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      full_redeploy:
+        description: Delete all files on the server before deploying
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -47,9 +53,10 @@ jobs:
         run: bun run build
 
       - name: Push files
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_LOGIN }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
+          dangerous-clean-slate: ${{ inputs.full_redeploy }}
