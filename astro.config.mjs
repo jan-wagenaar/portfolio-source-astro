@@ -18,10 +18,11 @@ export default defineConfig({
         include: ["src/lib/obfuscate/*.ts"],
         options: {
           controlFlowFlattening: true,
-          controlFlowFlatteningThreshold: 1,
+          // Both thresholds at 1 combine to make javascript-obfuscator@4.2.2+ ~9x slower than 4.1.x on this file; keep below 1
+          controlFlowFlatteningThreshold: 0.75,
           stringArray: true,
           stringArrayEncoding: ["rc4"],
-          stringArrayThreshold: 1,
+          stringArrayThreshold: 0.75,
           splitStrings: true,
           splitStringsChunkLength: 5,
           selfDefending: process.env.NODE_ENV === "production",
