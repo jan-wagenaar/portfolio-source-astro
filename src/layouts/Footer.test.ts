@@ -18,6 +18,6 @@ describe("Footer component", () => {
     const result = await container.renderToString(Footer);
 
     expect(result).toContain("justify-center");
-    expect(result).toContain("grid-column:footer-center");
+    expect(result).toContain("col-[footer-center]");
   });
 });
