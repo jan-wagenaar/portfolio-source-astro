@@ -13,18 +13,13 @@ export default defineConfig({
   vite: {
     plugins: [
       tailwindcss(),
-      // Keep obfuscatorPlugin at the end of the array
       obfuscatorPlugin({
         include: ["src/lib/obfuscate/*.ts"],
         options: {
-          controlFlowFlattening: true,
-          controlFlowFlatteningThreshold: 1,
+          advertisement: false,
           stringArray: true,
           stringArrayEncoding: ["rc4"],
           stringArrayThreshold: 1,
-          splitStrings: true,
-          splitStringsChunkLength: 5,
-          selfDefending: process.env.NODE_ENV === "production",
           debugProtection: process.env.NODE_ENV === "production",
         },
       }),
