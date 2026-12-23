@@ -1,9 +1,14 @@
-const SEED = "jw-contact-mask-v1";
-
 function getInitialState(): number {
   let state = 0x811c9dc5;
+  const seed = import.meta.env.PUBLIC_CONTACT_MASK_SEED;
 
-  for (const character of SEED) {
+  if (!seed) {
+    throw new Error(
+      "Missing required environment variable: PUBLIC_CONTACT_MASK_SEED",
+    );
+  }
+
+  for (const character of seed) {
     state = Math.imul(state ^ character.charCodeAt(0), 0x01000193);
   }
 

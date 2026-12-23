@@ -27,6 +27,7 @@ jobs:
         env:
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           CONTACT_PHONE: ${{ vars.CONTACT_PHONE }}
+          PUBLIC_CONTACT_MASK_SEED: ${{ secrets.PUBLIC_CONTACT_MASK_SEED }}
 
   deploy:
     needs: build

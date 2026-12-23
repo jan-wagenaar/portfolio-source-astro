@@ -68,16 +68,17 @@ All commands are run from the root of the project:
 
 The contact email and phone number are supplied at build time and are not stored
 in the repository. For local builds, copy `.env.example` to `.env.local` and set
-`CONTACT_EMAIL` and `CONTACT_PHONE`.
+`CONTACT_EMAIL`, `CONTACT_PHONE`, and `PUBLIC_CONTACT_MASK_SEED`.
 
-The deployment workflow reads these values from GitHub Actions secrets with the
-same names. Add `CONTACT_EMAIL` and `CONTACT_PHONE` under **Settings → Secrets
-and variables → Actions → Repository secrets**. The build will fail if either
-value is missing.
+The deployment workflow reads these values from GitHub Actions repository
+variables with the same names. Add them under **Settings → Secrets and variables
+→ Actions → Repository variables**. The build will fail if any value is missing.
 
 These values are included in the obfuscated contact-link JavaScript sent to
 visitors, so obfuscation discourages automated scraping but does not make the
-details secret from someone inspecting the deployed site.
+details secret from someone inspecting the deployed site. The mask seed is also
+public in the generated client-side code; it only controls the obfuscation and
+must not be treated as a secret.
 
 ### Deployment
 
