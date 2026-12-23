@@ -1,21 +1,22 @@
+import { decodeContactValue } from "./contact-value";
+
 export type ContactType = "email" | "phone";
 
-// This code will be obfuscated in the build step to hide email and phone from bots
-
 function getContact(anchorElement: HTMLAnchorElement): void {
-  const contactType = anchorElement.getAttribute(
-    "data-contact-type",
-  ) as ContactType;
-  if (!anchorElement) throw new Error("anchorElement not found");
-  if (!contactType) throw new Error("Contact type not specified");
+  const contactType = anchorElement.getAttribute("data-contact-type");
+  const encodedContactValue = anchorElement.getAttribute("data-contact-value");
+  if (contactType !== "email" && contactType !== "phone") {
+    throw new Error("Invalid contact type");
+  }
+  if (!encodedContactValue) {
+    throw new Error("Contact value not specified");
+  }
+  const contactValue = encodedContactValue;
 
   function reveal(): void {
-    if (!anchorElement) throw new Error("anchorElement not found");
-    if (contactType === "email") {
-      anchorElement.href = `mailto:redacted@example.invalid`;
-    } else if (contactType === "phone") {
-      anchorElement.href = `tel:REDACTED`;
-    }
+    const decodedContactValue = decodeContactValue(contactValue);
+    const protocol = contactType === "email" ? "mailto" : "tel";
+    anchorElement.href = `${protocol}:${decodedContactValue}`;
     anchorElement.removeEventListener("mouseenter", reveal);
     anchorElement.removeEventListener("focus", reveal);
   }

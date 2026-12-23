@@ -1,12 +1,30 @@
 ---
 import type { ContactType } from "@lib/obfuscate/obfuscate-contact-details";
-const { ContactType: ContactType } = Astro.props;
+import { encodeContactValue } from "@lib/obfuscate/contact-value";
+
+interface Props {
+  contactType: ContactType;
+}
+
+const { contactType } = Astro.props;
+const contactValue =
+  contactType === "email"
+    ? import.meta.env.CONTACT_EMAIL
+    : import.meta.env.CONTACT_PHONE;
+
+if (!contactValue) {
+  const envName = contactType === "email" ? "CONTACT_EMAIL" : "CONTACT_PHONE";
+  throw new Error(`Missing required environment variable: ${envName}`);
+}
+
+const encodedContactValue = encodeContactValue(contactValue);
 ---
 
 <a
   href="#"
-  data-contact-type={ContactType}
-  class=`contact-link-${ContactType} flex flex-col items-center gap-4 text-2xl font-bold cursor-pointer`
+  data-contact-type={contactType}
+  data-contact-value={encodedContactValue}
+  class=`contact-link-${contactType} flex flex-col items-center gap-4 text-2xl font-bold cursor-pointer`
 >
   <slot />
 </a>

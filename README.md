@@ -64,6 +64,33 @@ All commands are run from the root of the project:
 | `bun coverage`  | Run tests with coverage report              |
 | `bun astro ...` | Run Astro CLI commands (e.g. `astro check`) |
 
+### Contact details
+
+The contact email and phone number are supplied at build time and are not stored
+in the repository. For local builds, copy `.env.example` to `.env.local` and set
+`CONTACT_EMAIL` and `CONTACT_PHONE`.
+
+The deployment workflow reads these values from GitHub Actions secrets with the
+same names. Add `CONTACT_EMAIL` and `CONTACT_PHONE` under **Settings → Secrets
+and variables → Actions → Repository secrets**. The build will fail if either
+value is missing.
+
+These values are included in the obfuscated contact-link JavaScript sent to
+visitors, so obfuscation discourages automated scraping but does not make the
+details secret from someone inspecting the deployed site.
+
+### Deployment
+
+Pushes to `main` build the site with Bun and deploy the `dist/` output to
+GitHub Pages. Enable **Settings → Pages → Build and deployment → GitHub Actions**
+for this repository. The workflow uses the `production` environment for the
+build and deploys through the `github-pages` environment.
+
+The site uses `www.janwagenaar.nl` as its custom domain. Configure that domain
+under **Settings → Pages** and point its DNS CNAME record to
+`jan-wagenaar.github.io`. The `public/CNAME` file preserves the domain in each
+deployment.
+
 ## ✍️ Adding a Blog Post
 
 1. Create a new `.mdx` file in `src/content/posts/` using the naming convention:

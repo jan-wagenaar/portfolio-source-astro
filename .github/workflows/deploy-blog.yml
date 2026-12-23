@@ -1,62 +1,40 @@
-name: Deploy blog
+name: Deploy to GitHub Pages
 
 on:
+  # Trigger the workflow every time you push to the `main` branch
+  # Using a different branch name? Replace `main` with your branch’s name
   push:
-    branches:
-      - main
+    branches: [main]
+  # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
-    inputs:
-      full_redeploy:
-        description: Delete all files on the server before deploying
-        required: false
-        default: false
-        type: boolean
 
+# Allow this job to clone the repo and create a page deployment
 permissions:
-  contents: write
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
-  deploy:
-    name: Deploy blog
+  build:
     runs-on: ubuntu-latest
-    environment: production
-    if: startsWith(github.event.head_commit.message, 'wip') == false
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v6
+      - name: Checkout your repository using git
+        uses: actions/checkout@v7
+      - name: Install, build, and upload your site
+        uses: withastro/action@v6
+        # with:
+        #   package-manager: bun@latest
+        env:
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          CONTACT_PHONE: ${{ vars.CONTACT_PHONE }}
 
-      - uses: actions/setup-node@v6
-        with:
-          node-version: 24
-          package-manager-cache: false
-
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v1
-
-      - name: Cache dependencies
-        id: cache-bun
-        uses: actions/cache@v4
-        with:
-          path: |
-            .bun
-            node_modules
-            ~/.bun
-          key: ${{ runner.os }}-bun-${{ hashFiles('**/bun.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-bun-
-
-      - name: Install dependencies
-        if: steps.cache-bun.outputs.cache-hit != 'true'
-        run: bun install --frozen-lockfile
-
-      - name: Build website
-        run: bun run build
-
-      - name: Push files
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_LOGIN }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./dist/
-          dangerous-clean-slate: ${{ inputs.full_redeploy }}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
